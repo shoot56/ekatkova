@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ek/neighbourhoods-grid",
+  "title": "Neighbourhoods Grid",
+  "category": "ek_blocks",
+  "icon": "location-alt",
+  "description": "Neighbourhood highlight cards grid.",
+  "keywords": ["neighbourhoods", "areas", "grid"],
+  "acf": {
+    "mode": "preview",
+    "blockVersion": 3,
+    "renderTemplate": "block-render.php"
+  },
+  "supports": {
+    "anchor": true,
+    "align": false
+  },
+  "style": ["file:./style.css"]
+}

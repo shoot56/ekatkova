@@ -1,0 +1,109 @@
+{
+    "key": "group_ek_value_cards",
+    "title": "Block: Value Cards",
+    "fields": [
+        {
+            "key": "field_ekvc_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekvc_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekvc_cards",
+            "label": "Cards",
+            "name": "cards",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "block",
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_ekvc_card_title",
+            "button_label": "Add Card",
+            "sub_fields": [
+                {
+                    "key": "field_ekvc_card_key",
+                    "label": "Key",
+                    "name": "key",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "20", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "01",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_ekvc_cards"
+                },
+                {
+                    "key": "field_ekvc_card_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "40", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_ekvc_cards"
+                },
+                {
+                    "key": "field_ekvc_card_body",
+                    "label": "Body",
+                    "name": "body",
+                    "type": "textarea",
+                    "required": 0,
+                    "wrapper": { "width": "", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 3,
+                    "placeholder": "",
+                    "new_lines": "",
+                    "parent_repeater": "field_ekvc_cards"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek\/value-cards"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1749456001
+}

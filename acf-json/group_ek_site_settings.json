@@ -1,0 +1,142 @@
+{
+    "key": "group_ek_site_settings",
+    "title": "Site Settings",
+    "fields": [
+        {
+            "key": "field_ek_brand_name",
+            "label": "Brand Name",
+            "name": "brand_name",
+            "type": "text",
+            "default_value": "Elina Katkova"
+        },
+        {
+            "key": "field_ek_brand_role",
+            "label": "Brand Role",
+            "name": "brand_role",
+            "type": "text",
+            "default_value": "Broker"
+        },
+        {
+            "key": "field_ek_brand_role_long",
+            "label": "Brand Role (Footer)",
+            "name": "brand_role_long",
+            "type": "text",
+            "default_value": "Broker · Toronto · GTA"
+        },
+        {
+            "key": "field_ek_phone",
+            "label": "Phone",
+            "name": "phone",
+            "type": "text",
+            "default_value": "647.273.5450"
+        },
+        {
+            "key": "field_ek_email",
+            "label": "Email",
+            "name": "email",
+            "type": "email",
+            "default_value": "elina@elinakatkova.ca"
+        },
+        {
+            "key": "field_ek_office_address",
+            "label": "Office Address",
+            "name": "office_address",
+            "type": "textarea",
+            "rows": 4,
+            "default_value": "Royal LePage Signature Realty\n1280 Finch Ave W, Suite 312\nToronto, ON M3J 3K6"
+        },
+        {
+            "key": "field_ek_contact_page",
+            "label": "Contact Page URL",
+            "name": "contact_page",
+            "type": "url"
+        },
+        {
+            "key": "field_ek_copyright",
+            "label": "Copyright Text",
+            "name": "copyright_text",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_social_links",
+            "label": "Social Links",
+            "name": "social_links",
+            "type": "repeater",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_ek_social_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text"
+                },
+                {
+                    "key": "field_ek_social_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "url"
+                }
+            ]
+        },
+        {
+            "key": "field_ek_cf7_general",
+            "label": "CF7 — General Contact",
+            "name": "cf7_form_general",
+            "type": "number",
+            "instructions": "Contact Form 7 form ID"
+        },
+        {
+            "key": "field_ek_cf7_buyer",
+            "label": "CF7 — Buyer Brief",
+            "name": "cf7_form_buyer",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_cf7_valuation",
+            "label": "CF7 — Valuation Request",
+            "name": "cf7_form_valuation",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_cf7_inquiry",
+            "label": "CF7 — Listing Inquiry",
+            "name": "cf7_form_inquiry",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_cf7_newsletter",
+            "label": "CF7 — Newsletter",
+            "name": "cf7_form_newsletter",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_agent_photo",
+            "label": "Agent Photo",
+            "name": "agent_photo",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_ek_agent_bio",
+            "label": "Agent Bio (short)",
+            "name": "agent_bio",
+            "type": "textarea",
+            "rows": 3
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "site-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+}

@@ -1,0 +1,67 @@
+{
+    "key": "group_ek_prose_block",
+    "title": "Block: Prose Block",
+    "fields": [
+        {
+            "key": "field_ek_prose_block_content",
+            "label": "Content",
+            "name": "content",
+            "type": "wysiwyg",
+            "instructions": "",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_ek_prose_block_centered",
+            "label": "Centered",
+            "name": "centered",
+            "type": "true_false",
+            "instructions": "Adds is-centered modifier.",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_ek_prose_block_dropcap",
+            "label": "Drop Cap",
+            "name": "dropcap",
+            "type": "true_false",
+            "instructions": "Disable to add no-dropcap modifier.",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "message": "",
+            "default_value": 1,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/prose-block"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1749456003
+}

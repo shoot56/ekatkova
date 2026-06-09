@@ -1,0 +1,33 @@
+{
+    "key": "group_ek_testimonial_cpt",
+    "title": "Testimonial Details",
+    "fields": [
+        {
+            "key": "field_ek_testimonial_location",
+            "label": "Location",
+            "name": "location",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_testimonial_property_type",
+            "label": "Property Type",
+            "name": "property_type",
+            "type": "text"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "testimonial"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+}

@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/hero-home",
+	"title": "Hero Home",
+	"category": "ek_landing",
+	"icon": "cover-image",
+	"description": "Homepage hero with portrait, CTAs, and trust stats.",
+	"keywords": [ "hero", "home", "landing" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

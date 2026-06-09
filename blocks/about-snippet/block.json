@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/about-snippet",
+	"title": "About Snippet",
+	"category": "ek_blocks",
+	"icon": "id-alt",
+	"description": "About section with portrait, quote, body copy, signature, and CTA.",
+	"keywords": [ "about", "bio", "quote" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"postTypes": [ "page" ],
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"style": [ "file:./style.css" ]
+}

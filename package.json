@@ -1,0 +1,10 @@
+{
+  "name": "ekatkova",
+  "private": true,
+  "scripts": {
+    "compile-scss": "sass blocks:blocks scss:css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.94.0"
+  }
+}

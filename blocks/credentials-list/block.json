@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/credentials-list",
+	"title": "Credentials List",
+	"category": "ek_blocks",
+	"icon": "awards",
+	"description": "Two-column credentials grid with key/value pairs.",
+	"keywords": [ "credentials", "list", "facts" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"postTypes": [ "page" ],
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"style": [ "file:./style.css" ]
+}

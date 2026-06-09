@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ek/site-cta-strip",
+  "title": "Site CTA Strip",
+  "category": "ek_blocks",
+  "icon": "megaphone",
+  "description": "Full-width call-to-action strip.",
+  "keywords": ["cta", "banner", "button"],
+  "acf": {
+    "mode": "preview",
+    "blockVersion": 3,
+    "renderTemplate": "block-render.php"
+  },
+  "supports": {
+    "anchor": true,
+    "align": false
+  },
+  "style": ["file:./style.css"]
+}

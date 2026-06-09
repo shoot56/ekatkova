@@ -1,0 +1,172 @@
+{
+    "key": "group_ek_listing_details",
+    "title": "Listing Details",
+    "fields": [
+        {
+            "key": "field_ek_mls_number",
+            "label": "MLS Number",
+            "name": "mls_number",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_external_id",
+            "label": "External ID",
+            "name": "external_id",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_import_source",
+            "label": "Import Source",
+            "name": "import_source",
+            "type": "select",
+            "choices": {
+                "manual": "Manual",
+                "csv": "CSV",
+                "mls": "MLS"
+            },
+            "default_value": "manual"
+        },
+        {
+            "key": "field_ek_last_synced",
+            "label": "Last Synced At",
+            "name": "last_synced_at",
+            "type": "date_time_picker",
+            "display_format": "Y-m-d H:i:s",
+            "return_format": "Y-m-d H:i:s"
+        },
+        {
+            "key": "field_ek_listing_status",
+            "label": "Status Badge",
+            "name": "listing_status",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_is_featured",
+            "label": "Featured Listing",
+            "name": "is_featured",
+            "type": "true_false",
+            "ui": 1
+        },
+        {
+            "key": "field_ek_price",
+            "label": "Price",
+            "name": "price",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_price_label",
+            "label": "Price Label Override",
+            "name": "price_label",
+            "type": "text",
+            "instructions": "e.g. From $649,000 or $3,200 / mo"
+        },
+        {
+            "key": "field_ek_address",
+            "label": "Address",
+            "name": "address",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_beds",
+            "label": "Bedrooms",
+            "name": "beds",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_baths",
+            "label": "Bathrooms",
+            "name": "baths",
+            "type": "number",
+            "step": "0.5"
+        },
+        {
+            "key": "field_ek_sqft",
+            "label": "Square Feet",
+            "name": "sqft",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_year_built",
+            "label": "Year Built",
+            "name": "year_built",
+            "type": "number"
+        },
+        {
+            "key": "field_ek_parking",
+            "label": "Parking",
+            "name": "parking",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_maintenance",
+            "label": "Maintenance",
+            "name": "maintenance",
+            "type": "text"
+        },
+        {
+            "key": "field_ek_gallery",
+            "label": "Gallery",
+            "name": "gallery",
+            "type": "gallery",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_ek_features",
+            "label": "Features",
+            "name": "features",
+            "type": "repeater",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_ek_feature_text",
+                    "label": "Feature",
+                    "name": "feature",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_ek_details_table",
+            "label": "Details Table",
+            "name": "details_table",
+            "type": "repeater",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_ek_detail_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text"
+                },
+                {
+                    "key": "field_ek_detail_value",
+                    "label": "Value",
+                    "name": "value",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_ek_map_location",
+            "label": "Map Location",
+            "name": "map_location",
+            "type": "google_map"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "listing"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+}

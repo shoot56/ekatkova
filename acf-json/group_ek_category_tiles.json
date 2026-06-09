@@ -1,0 +1,99 @@
+{
+    "key": "group_ek_category_tiles",
+    "title": "Block: Category Tiles",
+    "fields": [
+        {
+            "key": "field_ekct_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text"
+        },
+        {
+            "key": "field_ekct_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis."
+        },
+        {
+            "key": "field_ekct_link_label",
+            "label": "Link Label",
+            "name": "link_label",
+            "type": "text"
+        },
+        {
+            "key": "field_ekct_link_url",
+            "label": "Link URL",
+            "name": "link_url",
+            "type": "url"
+        },
+        {
+            "key": "field_ekct_source",
+            "label": "Source",
+            "name": "source",
+            "type": "select",
+            "choices": {
+                "taxonomy": "Listing Type Taxonomy",
+                "manual": "Manual Tiles"
+            },
+            "default_value": "taxonomy",
+            "return_format": "value"
+        },
+        {
+            "key": "field_ekct_manual_tiles",
+            "label": "Manual Tiles",
+            "name": "manual_tiles",
+            "type": "repeater",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_ekct_source",
+                        "operator": "==",
+                        "value": "manual"
+                    }
+                ]
+            ],
+            "layout": "block",
+            "button_label": "Add Tile",
+            "sub_fields": [
+                {
+                    "key": "field_ekct_tile_count",
+                    "label": "Count",
+                    "name": "count",
+                    "type": "text",
+                    "parent_repeater": "field_ekct_manual_tiles"
+                },
+                {
+                    "key": "field_ekct_tile_name",
+                    "label": "Name",
+                    "name": "name",
+                    "type": "text",
+                    "parent_repeater": "field_ekct_manual_tiles"
+                },
+                {
+                    "key": "field_ekct_tile_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "url",
+                    "parent_repeater": "field_ekct_manual_tiles"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/category-tiles"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1749427200
+}

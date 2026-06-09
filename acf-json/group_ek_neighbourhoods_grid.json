@@ -1,0 +1,102 @@
+{
+    "key": "group_ek_neighbourhoods_grid",
+    "title": "Block: Neighbourhoods Grid",
+    "fields": [
+        {
+            "key": "field_ekng_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text"
+        },
+        {
+            "key": "field_ekng_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis."
+        },
+        {
+            "key": "field_ekng_items",
+            "label": "Items",
+            "name": "items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Neighbourhood",
+            "sub_fields": [
+                {
+                    "key": "field_ekng_item_name",
+                    "label": "Name",
+                    "name": "name",
+                    "type": "text",
+                    "parent_repeater": "field_ekng_items"
+                },
+                {
+                    "key": "field_ekng_item_region",
+                    "label": "Region",
+                    "name": "region",
+                    "type": "text",
+                    "parent_repeater": "field_ekng_items"
+                },
+                {
+                    "key": "field_ekng_item_avg_price",
+                    "label": "Average Price",
+                    "name": "avg_price",
+                    "type": "text",
+                    "parent_repeater": "field_ekng_items"
+                },
+                {
+                    "key": "field_ekng_item_active_count",
+                    "label": "Active Count",
+                    "name": "active_count",
+                    "type": "text",
+                    "parent_repeater": "field_ekng_items"
+                },
+                {
+                    "key": "field_ekng_item_image",
+                    "label": "Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "parent_repeater": "field_ekng_items"
+                },
+                {
+                    "key": "field_ekng_item_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "url",
+                    "parent_repeater": "field_ekng_items"
+                },
+                {
+                    "key": "field_ekng_item_size",
+                    "label": "Size",
+                    "name": "size",
+                    "type": "select",
+                    "choices": {
+                        "large": "Large",
+                        "small": "Small"
+                    },
+                    "default_value": "small",
+                    "return_format": "value",
+                    "parent_repeater": "field_ekng_items"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/neighbourhoods-grid"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1749427200
+}

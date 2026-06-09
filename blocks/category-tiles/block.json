@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ek/category-tiles",
+  "title": "Category Tiles",
+  "category": "ek_blocks",
+  "icon": "grid-view",
+  "description": "Browse listings by category tiles.",
+  "keywords": ["category", "listings", "tiles"],
+  "acf": {
+    "mode": "preview",
+    "blockVersion": 3,
+    "renderTemplate": "block-render.php"
+  },
+  "supports": {
+    "anchor": true,
+    "align": false
+  },
+  "style": ["file:./style.css"]
+}

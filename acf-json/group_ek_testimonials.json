@@ -1,0 +1,103 @@
+{
+    "key": "group_ek_testimonials",
+    "title": "Block: Testimonials",
+    "fields": [
+        {
+            "key": "field_ekt_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text"
+        },
+        {
+            "key": "field_ekt_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis."
+        },
+        {
+            "key": "field_ekt_source",
+            "label": "Source",
+            "name": "source",
+            "type": "select",
+            "choices": {
+                "repeater": "Repeater",
+                "cpt": "Testimonials CPT"
+            },
+            "default_value": "repeater",
+            "return_format": "value"
+        },
+        {
+            "key": "field_ekt_dark_section",
+            "label": "Dark Section",
+            "name": "dark_section",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_ekt_items",
+            "label": "Testimonials",
+            "name": "items",
+            "type": "repeater",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_ekt_source",
+                        "operator": "==",
+                        "value": "repeater"
+                    }
+                ]
+            ],
+            "layout": "block",
+            "button_label": "Add Testimonial",
+            "sub_fields": [
+                {
+                    "key": "field_ekt_item_quote",
+                    "label": "Quote",
+                    "name": "quote",
+                    "type": "textarea",
+                    "rows": 3,
+                    "parent_repeater": "field_ekt_items"
+                },
+                {
+                    "key": "field_ekt_item_name",
+                    "label": "Name",
+                    "name": "name",
+                    "type": "text",
+                    "parent_repeater": "field_ekt_items"
+                },
+                {
+                    "key": "field_ekt_item_location",
+                    "label": "Location",
+                    "name": "location",
+                    "type": "text",
+                    "parent_repeater": "field_ekt_items"
+                },
+                {
+                    "key": "field_ekt_item_property_type",
+                    "label": "Property Type",
+                    "name": "property_type",
+                    "type": "text",
+                    "parent_repeater": "field_ekt_items"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/testimonials"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1749427200
+}

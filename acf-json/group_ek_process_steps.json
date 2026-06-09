@@ -1,0 +1,128 @@
+{
+    "key": "group_ek_process_steps",
+    "title": "Block: Process Steps",
+    "fields": [
+        {
+            "key": "field_ekps_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekps_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekps_columns",
+            "label": "Columns",
+            "name": "columns",
+            "type": "select",
+            "required": 0,
+            "wrapper": { "width": "25", "class": "", "id": "" },
+            "choices": {
+                "3": "3 columns",
+                "4": "4 columns"
+            },
+            "default_value": "4",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": ""
+        },
+        {
+            "key": "field_ekps_steps",
+            "label": "Steps",
+            "name": "steps",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "block",
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_ekps_step_title",
+            "button_label": "Add Step",
+            "sub_fields": [
+                {
+                    "key": "field_ekps_step_number",
+                    "label": "Number",
+                    "name": "number",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "25", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "Step 01",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_ekps_steps"
+                },
+                {
+                    "key": "field_ekps_step_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "35", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_ekps_steps"
+                },
+                {
+                    "key": "field_ekps_step_body",
+                    "label": "Body",
+                    "name": "body",
+                    "type": "textarea",
+                    "required": 0,
+                    "wrapper": { "width": "", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 3,
+                    "placeholder": "",
+                    "new_lines": "",
+                    "parent_repeater": "field_ekps_steps"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek\/process-steps"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1749456002
+}

@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Elina Katkova · Broker · Toronto, GTA</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="frontpage-styles.css" />
+
+<!-- AOS — Animate On Scroll -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+<style>
+  /* ─── Restrained AOS overrides ───────────────────────────────
+     Default AOS translates 100px and can feel theatrical. For a
+     luxury real-estate tone we cut distance to ~18px, slow the
+     easing slightly, and keep everything fade-led. */
+  [data-aos="fade-up"]    { transform: translateY(18px); }
+  [data-aos="fade-down"]  { transform: translateY(-18px); }
+  [data-aos="fade-right"] { transform: translateX(-22px); }
+  [data-aos="fade-left"]  { transform: translateX(22px); }
+  [data-aos="fade-up"],
+  [data-aos="fade-down"],
+  [data-aos="fade-right"],
+  [data-aos="fade-left"],
+  [data-aos="fade"] { opacity: 0; transition-property: transform, opacity; }
+  [data-aos].aos-animate { opacity: 1; transform: none; }
+
+  /* Honour reduced-motion: no transform, no fade — content just shows. */
+  @media (prefers-reduced-motion: reduce) {
+    [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
+</style>
+<noscript><style>[data-aos]{opacity:1 !important;transform:none !important;}</style></noscript>
+</head>
+<body>
+
+<!-- ─── Header ─────────────────────────────────────────────── -->
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <a href="#" class="site-header__brand" rel="home">
+      <span class="site-header__brand-name">Elina Katkova</span>
+      <span class="site-header__brand-role">Broker</span>
+    </a>
+    <nav class="site-header__nav" aria-label="Primary">
+      <ul class="site-nav">
+        <li class="current-menu-item"><a href="#">Home</a></li>
+        <li><a href="About - Cobalt.html">About</a></li>
+        <li><a href="Buy - Cobalt.html">Buy</a></li>
+        <li><a href="Sell - Cobalt.html">Sell</a></li>
+        <li><a href="Listings - Archive.html">Listings</a></li>
+        <li><a href="#">Neighbourhoods</a></li>
+        <li><a href="#">Journal</a></li>
+      </ul>
+      <a href="Contact - Cobalt.html" class="site-header__contact-pill">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ─── 1) Hero — compact ─────────────────────────────────── -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div class="hero__left">
+        <span class="eyebrow">Toronto · GTA · Residential &amp; Commercial</span>
+        <h1 class="hero__title">A thoughtful approach to <em>buying &amp; selling</em> in the GTA.</h1>
+        <p class="hero__lead">Independent broker working with families, investors and pre-construction buyers across Toronto and the Greater Toronto Area since 2009.</p>
+        <div class="hero__ctas">
+          <a href="Buy - Cobalt.html" class="btn btn--primary">Buy with Elina</a>
+          <a href="Sell - Cobalt.html" class="btn btn--secondary">Sell with Elina</a>
+        </div>
+        <div class="hero__trust">
+          <div>
+            <div class="trust__n">17</div>
+            <div class="trust__l">Years of experience</div>
+          </div>
+          <div>
+            <div class="trust__n">$340M+</div>
+            <div class="trust__l">Sold to date</div>
+          </div>
+          <div>
+            <div class="trust__n">4.9★</div>
+            <div class="trust__l">Google reviews</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__image ph-image">
+        <span class="ph-image__label">HERO PORTRAIT · 4:5 · ELINA + TORONTO BACKDROP</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 2) Search categories ──────────────────────────────── -->
+<section class="section section--paper">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <span class="eyebrow">Browse the market</span>
+        <h2 class="section-title">Find a home by <em>category</em>.</h2>
+      </div>
+      <a href="Listings - Archive.html" class="text-link">View all listings →</a>
+    </div>
+    <div class="categories">
+      <a href="#" class="cat-tile">
+        <span class="cat-tile__count">128 listings</span>
+        <span class="cat-tile__name">Condos</span>
+        <span class="cat-tile__arrow">View →</span>
+      </a>
+      <a href="#" class="cat-tile">
+        <span class="cat-tile__count">76 listings</span>
+        <span class="cat-tile__name">Houses</span>
+        <span class="cat-tile__arrow">View →</span>
+      </a>
+      <a href="#" class="cat-tile">
+        <span class="cat-tile__count">42 projects</span>
+        <span class="cat-tile__name">Pre-Construction</span>
+        <span class="cat-tile__arrow">View →</span>
+      </a>
+      <a href="#" class="cat-tile">
+        <span class="cat-tile__count">18 listings</span>
+        <span class="cat-tile__name">Commercial</span>
+        <span class="cat-tile__arrow">View →</span>
+      </a>
+      <a href="#" class="cat-tile">
+        <span class="cat-tile__count">54 listings</span>
+        <span class="cat-tile__name">Rentals</span>
+        <span class="cat-tile__arrow">View →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 3) Featured listings ──────────────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <span class="eyebrow">Featured · Just listed</span>
+        <h2 class="section-title">Three for <em>this week</em>.</h2>
+      </div>
+      <a href="Listings - Archive.html" class="text-link">All listings →</a>
+    </div>
+
+    <div class="listings-grid">
+      <a href="#" class="listing-card">
+        <div class="listing-card__photo ph-image">
+          <span class="listing-card__tag">Just Listed</span>
+          <span class="ph-image__label">LISTING · 4:3</span>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__neigh">Yorkville · Condo</span>
+          <span class="listing-card__addr">155 Yorkville Ave, #2104</span>
+          <span class="listing-card__price">$1,489,000</span>
+          <div class="listing-card__specs">
+            <span><b>2</b> Bed</span>
+            <span><b>2</b> Bath</span>
+            <span><b>1,140</b> sqft</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="listing-card">
+        <div class="listing-card__photo ph-image">
+          <span class="listing-card__tag">Open House Sun</span>
+          <span class="ph-image__label">LISTING · 4:3</span>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__neigh">Forest Hill · House</span>
+          <span class="listing-card__addr">82 Old Forest Hill Rd</span>
+          <span class="listing-card__price">$3,795,000</span>
+          <div class="listing-card__specs">
+            <span><b>5</b> Bed</span>
+            <span><b>4</b> Bath</span>
+            <span><b>3,420</b> sqft</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="listing-card">
+        <div class="listing-card__photo ph-image">
+          <span class="listing-card__tag">Pre-Construction</span>
+          <span class="ph-image__label">LISTING · 4:3</span>
+        </div>
+        <div class="listing-card__body">
+          <span class="listing-card__neigh">King West · Condo</span>
+          <span class="listing-card__addr">543 King St W, Tower B</span>
+          <span class="listing-card__price">From $649,000</span>
+          <div class="listing-card__specs">
+            <span><b>1–3</b> Bed</span>
+            <span><b>2027</b> Occupancy</span>
+            <span><b>520+</b> sqft</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 4) About snippet ──────────────────────────────────── -->
+<section class="section section--paper">
+  <div class="container">
+    <div class="about-snippet">
+      <div class="about-snippet__image ph-image">
+        <span class="ph-image__label">ELINA · 4:5 PORTRAIT</span>
+      </div>
+      <div class="about-snippet__copy">
+        <span class="eyebrow">About Elina</span>
+        <p class="about-snippet__quote">"Real estate is the most personal business decision most of us ever make. I treat it that way."</p>
+        <p class="about-snippet__body">
+          Born in Moscow, working in Toronto since 2007 and licensed since 2009, I work with first-time buyers, families upgrading, and investors building portfolios across the GTA. Bilingual (English / Russian) — and I read every contract twice.
+        </p>
+        <p class="about-snippet__sig">— Elina</p>
+        <a href="#" class="about-snippet__cta btn btn--secondary">Read my full story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 5) Buyers / Sellers split ─────────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="section__head" style="text-align: center;">
+      <span class="eyebrow">Two paths</span>
+      <h2 class="section-title" style="margin-left: auto; margin-right: auto;">Whichever side of the deal <em>you're on</em>.</h2>
+    </div>
+
+    <div class="split">
+      <a href="Buy - Cobalt.html" class="split__col">
+        <span class="split__num">01</span>
+        <h3 class="split__title">Buying in <em>the GTA</em></h3>
+        <p class="split__body">Curated property search, pre-construction access, mortgage broker introductions, and negotiation that protects your downside.</p>
+        <ul class="split__list">
+          <li>Resale + pre-construction inventory</li>
+          <li>Neighbourhood-level guidance</li>
+          <li>Bilingual support · EN / RU</li>
+        </ul>
+        <span class="split__cta text-link">Start your search →</span>
+      </a>
+      <a href="Sell - Cobalt.html" class="split__col">
+        <span class="split__num">02</span>
+        <h3 class="split__title">Selling for <em>more</em></h3>
+        <p class="split__body">A full marketing package — staging, professional photo &amp; video, social distribution, and pricing strategy backed by current GTA data.</p>
+        <ul class="split__list">
+          <li>Free home valuation, no obligation</li>
+          <li>Staging &amp; pre-listing prep</li>
+          <li>Targeted marketing across MLS + social</li>
+        </ul>
+        <span class="split__cta text-link">Get a free valuation →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 6) Neighbourhood highlights ──────────────────────── -->
+<section class="section section--paper">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <span class="eyebrow">GTA neighbourhoods</span>
+        <h2 class="section-title">Where you might want to <em>live</em>.</h2>
+      </div>
+      <a href="#" class="text-link">All neighbourhoods →</a>
+    </div>
+
+    <div class="neighs">
+      <a href="#" class="neigh-card neigh-card--lg">
+        <div class="neigh-card__image ph-image">
+          <span class="ph-image__label">YORKVILLE · 4:5</span>
+        </div>
+        <div class="neigh-card__body">
+          <span class="eyebrow">Toronto · Central</span>
+          <span class="neigh-card__name">Yorkville</span>
+          <div class="neigh-card__meta">
+            <span>Avg <b>$1.8M</b></span>
+            <span>42 active</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="neigh-card neigh-card--sm">
+        <div class="neigh-card__image ph-image">
+          <span class="ph-image__label">FOREST HILL · 5:3</span>
+        </div>
+        <div class="neigh-card__body">
+          <span class="neigh-card__name">Forest Hill</span>
+          <div class="neigh-card__meta">
+            <span>Avg <b>$3.4M</b></span>
+            <span>18 active</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="neigh-card neigh-card--sm">
+        <div class="neigh-card__image ph-image">
+          <span class="ph-image__label">KING WEST · 5:3</span>
+        </div>
+        <div class="neigh-card__body">
+          <span class="neigh-card__name">King West</span>
+          <div class="neigh-card__meta">
+            <span>Avg <b>$1.1M</b></span>
+            <span>76 active</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="neigh-card neigh-card--sm">
+        <div class="neigh-card__image ph-image">
+          <span class="ph-image__label">RICHMOND HILL · 5:3</span>
+        </div>
+        <div class="neigh-card__body">
+          <span class="neigh-card__name">Richmond Hill</span>
+          <div class="neigh-card__meta">
+            <span>Avg <b>$1.6M</b></span>
+            <span>54 active</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="neigh-card neigh-card--sm">
+        <div class="neigh-card__image ph-image">
+          <span class="ph-image__label">VAUGHAN · 5:3</span>
+        </div>
+        <div class="neigh-card__body">
+          <span class="neigh-card__name">Vaughan</span>
+          <div class="neigh-card__meta">
+            <span>Avg <b>$1.4M</b></span>
+            <span>89 active</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 7) Testimonials — dark island ─────────────────────── -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <span class="eyebrow">What clients say</span>
+        <h2 class="section-title">Built on <em>repeat business</em>.</h2>
+      </div>
+      <a href="#" class="text-link text-link--on-dark">All testimonials →</a>
+    </div>
+
+    <div class="testimonials__grid">
+      <article class="testimonial">
+        <p class="testimonial__quote">"Elina sold our Yorkville condo in nine days, two percent above ask. She handled every showing herself."</p>
+        <div class="testimonial__author">
+          <span class="testimonial__name">Anna &amp; Mark T.</span>
+          <span class="testimonial__where">Yorkville · Condo · 2025</span>
+        </div>
+      </article>
+      <article class="testimonial">
+        <p class="testimonial__quote">"First-time buyers, didn't know where to start. Elina walked us through pre-approval, mortgage, and three offers before we closed."</p>
+        <div class="testimonial__author">
+          <span class="testimonial__name">Daniyar K.</span>
+          <span class="testimonial__where">Vaughan · House · 2024</span>
+        </div>
+      </article>
+      <article class="testimonial">
+        <p class="testimonial__quote">"Picked up two pre-construction units with her guidance — both have appreciated. She negotiates like a lawyer."</p>
+        <div class="testimonial__author">
+          <span class="testimonial__name">Sergei V.</span>
+          <span class="testimonial__where">King West · Investment · 2023</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 8) Blog preview ───────────────────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <span class="eyebrow">Market insights</span>
+        <h2 class="section-title">Recent <em>writing</em>.</h2>
+      </div>
+      <a href="#" class="text-link">All articles →</a>
+    </div>
+
+    <div class="blog-grid">
+      <a href="#" class="blog-card">
+        <div class="blog-card__image ph-image">
+          <span class="ph-image__label">ARTICLE · 5:3</span>
+        </div>
+        <div class="blog-card__meta">
+          <span>Market News</span>
+          <span>May 2026</span>
+          <span>6 min read</span>
+        </div>
+        <h3 class="blog-card__title">GTA Q2 market: condo inventory keeps climbing</h3>
+        <p class="blog-card__excerpt">Active condo listings in central Toronto are up 23% year-over-year. What it means for buyers and sellers this summer.</p>
+        <span class="blog-card__more text-link text-link--accent">Read article →</span>
+      </a>
+      <a href="#" class="blog-card">
+        <div class="blog-card__image ph-image">
+          <span class="ph-image__label">ARTICLE · 5:3</span>
+        </div>
+        <div class="blog-card__meta">
+          <span>Buyer Tips</span>
+          <span>Apr 2026</span>
+          <span>9 min read</span>
+        </div>
+        <h3 class="blog-card__title">Pre-construction in 2026: what's worth signing</h3>
+        <p class="blog-card__excerpt">Five projects in the GTA we're watching, plus the questions to ask before you put down a deposit.</p>
+        <span class="blog-card__more text-link text-link--accent">Read article →</span>
+      </a>
+      <a href="#" class="blog-card">
+        <div class="blog-card__image ph-image">
+          <span class="ph-image__label">ARTICLE · 5:3</span>
+        </div>
+        <div class="blog-card__meta">
+          <span>Seller Tips</span>
+          <span>Apr 2026</span>
+          <span>5 min read</span>
+        </div>
+        <h3 class="blog-card__title">How we sold 82 Old Forest Hill in 12 days</h3>
+        <p class="blog-card__excerpt">A short case study on staging, pricing and timing for a $3.7M Forest Hill home that closed 4% above ask.</p>
+        <span class="blog-card__more text-link text-link--accent">Read article →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 9) Contact form ───────────────────────────────────── -->
+<section class="section section--paper" id="contact">
+  <div class="container">
+    <div class="contact">
+      <div class="contact__copy">
+        <span class="eyebrow">Get in touch</span>
+        <h2 class="section-title">Tell me about <em>your move</em>.</h2>
+        <p class="section-sub">No obligation, no scripts. Fill in what you can and I'll be in touch within a business day.</p>
+
+        <div class="contact__direct">
+          <a href="tel:+14165550149" class="contact__phone">(416) 555 — 0149</a>
+          <a href="mailto:elina@elinakatkova.ca" class="contact__email">elina@elinakatkova.ca</a>
+        </div>
+      </div>
+
+      <form class="contact__form" onsubmit="event.preventDefault();">
+        <div class="contact__field">
+          <label for="cf-name" class="contact__label">Name</label>
+          <input id="cf-name" class="contact__input" type="text" placeholder="Anna Petrova" />
+        </div>
+        <div class="contact__field">
+          <label for="cf-phone" class="contact__label">Phone</label>
+          <input id="cf-phone" class="contact__input" type="tel" placeholder="(416) 555 — 0000" />
+        </div>
+        <div class="contact__field contact__field--wide">
+          <label for="cf-email" class="contact__label">Email</label>
+          <input id="cf-email" class="contact__input" type="email" placeholder="anna@example.com" />
+        </div>
+        <div class="contact__field contact__field--wide">
+          <label for="cf-msg" class="contact__label">What can I help with?</label>
+          <textarea id="cf-msg" class="contact__textarea" placeholder="Looking to sell our 2-bed in Yorkville this fall…"></textarea>
+        </div>
+        <button type="submit" class="contact__submit btn btn--accent">Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ─── CTA-strip ─────────────────────────────────────────── -->
+<section class="site-cta-strip" aria-labelledby="site-cta-strip-title">
+  <div class="site-cta-strip__inner">
+    <div>
+      <span class="site-cta-strip__eyebrow">Get in touch</span>
+      <h2 id="site-cta-strip-title" class="site-cta-strip__title">Looking to <em>buy, sell, or invest</em> in the GTA?</h2>
+    </div>
+    <a href="Contact - Cobalt.html" class="btn btn--accent">Book a consultation</a>
+  </div>
+</section>
+
+<!-- ─── Footer ────────────────────────────────────────────── -->
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer__inner">
+    <div>
+      <div class="site-footer__brand">Elina Katkova</div>
+      <div class="site-footer__brand-role">Broker · Toronto · GTA</div>
+      <address class="site-footer__address">
+        Royal LePage Signature Realty<br />
+        1280 Finch Ave W, Suite 312<br />
+        Toronto, ON M3J 3K6
+      </address>
+    </div>
+    <div>
+      <div class="site-footer__col-title">Navigate</div>
+      <ul class="site-footer__menu">
+        <li><a href="About - Cobalt.html">About</a></li>
+        <li><a href="Buy - Cobalt.html">Buy</a></li>
+        <li><a href="Sell - Cobalt.html">Sell</a></li>
+        <li><a href="Listings - Archive.html">Listings</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="site-footer__col-title">Discover</div>
+      <ul class="site-footer__menu">
+        <li><a href="#">Neighbourhoods</a></li>
+        <li><a href="#">Market Insights</a></li>
+        <li><a href="#">Pre-Construction</a></li>
+        <li><a href="#">Commercial</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="site-footer__col-title">Contact</div>
+      <a href="tel:+14165550149" class="site-footer__phone">(416) 555 — 0149</a>
+      <a href="mailto:elina@elinakatkova.ca" class="site-footer__email">elina@elinakatkova.ca</a>
+      <ul class="site-footer__socials">
+        <li><a href="#">IG</a></li>
+        <li><a href="#">FB</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__legal">
+    <span>© 2026 Elina Katkova · Royal LePage Signature Realty</span>
+    <span class="site-footer__legal-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </span>
+  </div>
+</footer>
+
+<!-- Sticky scroll behavior (mirrors theme/js/site-header.js) -->
+<script>
+(function () {
+  var header = document.querySelector('[data-site-header]');
+  if (!header) return;
+  var ticking = false;
+  function update() {
+    header.classList.toggle('is-scrolled', window.scrollY > 8);
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+  }, { passive: true });
+  update();
+})();
+</script>
+
+<!-- AOS — scroll reveals (mirrors theme/js/aos-init.js) -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+(function () {
+  if (typeof AOS === 'undefined') {
+    document.querySelectorAll('[data-aos]').forEach(function(el){ el.classList.add('aos-animate'); });
+    return;
+  }
+
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Assign data-aos attributes programmatically so markup stays clean
+     and the same rules port straight into the WordPress theme.
+     Each group: a selector, an animation, and an optional per-item
+     stagger (ms) applied across siblings within the same container. */
+  var groups = [
+    // Hero — gentle sequence down the left column, image fades in last
+    { sel: '.hero__left > *',        anim: 'fade-up',    stagger: 90 },
+    { sel: '.hero__image',           anim: 'fade-left' },
+
+    // Section headers across the page
+    { sel: '.section__head',         anim: 'fade-up' },
+
+    // Grids — stagger within each grid
+    { sel: '.categories > .cat-tile',        anim: 'fade-up', stagger: 70 },
+    { sel: '.listings-grid > .listing-card', anim: 'fade-up', stagger: 90 },
+    { sel: '.neighs > .neigh-card',          anim: 'fade-up', stagger: 70 },
+    { sel: '.testimonials__grid > .testimonial', anim: 'fade-up', stagger: 90 },
+    { sel: '.blog-grid > .blog-card',        anim: 'fade-up', stagger: 90 },
+
+    // About + split + contact — paired reveals
+    { sel: '.about-snippet__image',  anim: 'fade-right' },
+    { sel: '.about-snippet__copy',   anim: 'fade-left' },
+    { sel: '.split > .split__col',   anim: 'fade-up', stagger: 110 },
+    { sel: '.contact__copy',         anim: 'fade-right' },
+    { sel: '.contact__form-wrap, .contact__form', anim: 'fade-left' },
+
+    // Footer CTA strip
+    { sel: '.site-cta-strip__inner > *', anim: 'fade-up', stagger: 90 }
+  ];
+
+  groups.forEach(function (g) {
+    // Group siblings by their parent so stagger restarts per container
+    var nodes = Array.prototype.slice.call(document.querySelectorAll(g.sel));
+    var perParent = new Map();
+    nodes.forEach(function (el) {
+      if (el.hasAttribute('data-aos')) return; // first matching rule wins
+      el.setAttribute('data-aos', g.anim);
+      if (g.stagger) {
+        var p = el.parentNode;
+        var i = perParent.get(p) || 0;
+        if (i > 0) el.setAttribute('data-aos-delay', String(Math.min(i * g.stagger, 400)));
+        perParent.set(p, i + 1);
+      }
+    });
+  });
+
+  AOS.init({
+    duration: 650,
+    easing: 'ease-out-cubic',
+    once: true,          // reveal once — never replay on scroll-up
+    offset: 80,          // trigger a bit before the element enters
+    disable: reduced     // fully off when the user prefers reduced motion
+  });
+})();
+</script>
+<script src="site-mobile-nav.js" defer></script>
+
+</body>
+</html>

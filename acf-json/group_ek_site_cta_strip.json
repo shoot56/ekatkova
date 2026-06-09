@@ -1,0 +1,47 @@
+{
+    "key": "group_ek_site_cta_strip",
+    "title": "Block: Site CTA Strip",
+    "fields": [
+        {
+            "key": "field_ekcs_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text"
+        },
+        {
+            "key": "field_ekcs_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis."
+        },
+        {
+            "key": "field_ekcs_button_label",
+            "label": "Button Label",
+            "name": "button_label",
+            "type": "text"
+        },
+        {
+            "key": "field_ekcs_button_url",
+            "label": "Button URL",
+            "name": "button_url",
+            "type": "url"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/site-cta-strip"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1749427200
+}

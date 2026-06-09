@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/process-steps",
+	"title": "Process Steps",
+	"category": "ek_blocks",
+	"icon": "list-view",
+	"description": "Numbered process steps in a 3- or 4-column grid.",
+	"keywords": [ "process", "steps", "workflow" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"postTypes": [ "page" ],
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"style": [ "file:./style.css" ]
+}

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact · Elina Katkova · Toronto GTA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="frontpage-styles.css" />
+<link rel="stylesheet" href="pages-styles.css" />
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+<style>
+  [data-aos="fade-up"]{transform:translateY(18px);}
+  [data-aos="fade-right"]{transform:translateX(-22px);}
+  [data-aos="fade-left"]{transform:translateX(22px);}
+  [data-aos="fade-up"],[data-aos="fade-right"],[data-aos="fade-left"],[data-aos="fade"]{opacity:0;transition-property:transform,opacity;}
+  [data-aos].aos-animate{opacity:1;transform:none;}
+  @media (prefers-reduced-motion: reduce){[data-aos]{opacity:1!important;transform:none!important;transition:none!important;}}
+
+  /* Contact-page specifics */
+  .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: start; }
+  .contact-info { display: flex; flex-direction: column; gap: 36px; }
+  .contact-block { display: flex; flex-direction: column; gap: 6px; }
+  .contact-block__k { font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent-secondary); }
+  .contact-block__big { font-family: 'Fraunces', serif; font-size: 30px; font-weight: 400; color: var(--accent-primary); text-decoration: none; letter-spacing: -0.01em; line-height: 1.1; }
+  .contact-block__v { font-family: 'Jost', sans-serif; font-size: 15px; color: var(--fg-mid); line-height: 1.6; text-decoration: none; }
+  .contact-block__v a { color: var(--fg-mid); text-decoration: none; }
+  .contact-socials { display: flex; gap: 14px; }
+  .contact-socials a { font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fg-default); border: 1px solid var(--border-default); padding: 10px 16px; text-decoration: none; transition: border-color var(--ease), color var(--ease); }
+  .contact-socials a:hover { border-color: var(--fg-default); color: var(--accent-primary); }
+  .contact-map { aspect-ratio: 16 / 5; margin-top: 8px; }
+  @media (max-width: 991px) { .contact-grid { grid-template-columns: 1fr; gap: 40px; } }
+</style>
+</head>
+<body>
+
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <a href="Front page - Cobalt.html" class="site-header__brand" rel="home">
+      <span class="site-header__brand-name">Elina Katkova</span>
+      <span class="site-header__brand-role">Broker</span>
+    </a>
+    <nav class="site-header__nav" aria-label="Primary">
+      <ul class="site-nav">
+        <li><a href="Front page - Cobalt.html">Home</a></li>
+        <li><a href="About - Cobalt.html">About</a></li>
+        <li><a href="Buy - Cobalt.html">Buy</a></li>
+        <li><a href="Sell - Cobalt.html">Sell</a></li>
+        <li><a href="Listings - Archive.html">Listings</a></li>
+        <li><a href="#">Neighbourhoods</a></li>
+        <li><a href="#">Journal</a></li>
+      </ul>
+      <a href="Contact - Cobalt.html" class="site-header__contact-pill">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="page-hero">
+  <div class="container">
+    <div data-aos="fade-up" style="max-width:760px;">
+      <span class="eyebrow page-hero__eyebrow">Contact</span>
+      <h1 class="page-hero__title">Let's start a <em>conversation</em>.</h1>
+      <p class="page-hero__lead">Buying, selling, or just weighing your options in the GTA — reach out however suits you. I reply to every message within a business day.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact grid -->
+<section class="section section--paper">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <div class="contact-block">
+          <span class="contact-block__k">Call or text</span>
+          <a href="tel:+14165550149" class="contact-block__big">(416) 555 — 0149</a>
+        </div>
+        <div class="contact-block">
+          <span class="contact-block__k">Email</span>
+          <a href="mailto:elina@elinakatkova.ca" class="contact-block__big" style="font-size:24px;">elina@elinakatkova.ca</a>
+        </div>
+        <div class="contact-block">
+          <span class="contact-block__k">Office</span>
+          <span class="contact-block__v">Royal LePage Signature Realty<br />1280 Finch Ave W, Suite 312<br />Toronto, ON M3J 3K6</span>
+        </div>
+        <div class="contact-block">
+          <span class="contact-block__k">Hours</span>
+          <span class="contact-block__v">Mon–Fri 9:00–19:00 · Sat 10:00–16:00<br />Sun by appointment</span>
+        </div>
+        <div class="contact-block">
+          <span class="contact-block__k">Languages</span>
+          <span class="contact-block__v">English · Russian</span>
+        </div>
+        <div class="contact-block">
+          <span class="contact-block__k">Follow</span>
+          <div class="contact-socials">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact__form" data-aos="fade-left" onsubmit="event.preventDefault();" style="background:var(--bg-base);border:1px solid var(--border-default);padding:40px;">
+        <div class="contact__field"><label class="contact__label" for="c-name">Name</label><input class="contact__input" id="c-name" type="text" placeholder="Anna Petrova" /></div>
+        <div class="contact__field"><label class="contact__label" for="c-phone">Phone</label><input class="contact__input" id="c-phone" type="tel" placeholder="(416) 555 — 0000" /></div>
+        <div class="contact__field"><label class="contact__label" for="c-email">Email</label><input class="contact__input" id="c-email" type="email" placeholder="anna@example.com" /></div>
+        <div class="contact__field"><label class="contact__label" for="c-topic">I'm interested in</label>
+          <select class="contact__input" id="c-topic" style="appearance:none;-webkit-appearance:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%236B7280' stroke-width='1.2' fill='none'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right 4px center;cursor:pointer;">
+            <option>Buying</option><option>Selling</option><option>Pre-construction</option><option>Renting</option><option>Just exploring</option>
+          </select>
+        </div>
+        <div class="contact__field contact__field--wide"><label class="contact__label" for="c-msg">Message</label><textarea class="contact__textarea" id="c-msg" placeholder="Tell me a little about what you're looking for…"></textarea></div>
+        <button type="submit" class="contact__submit btn btn--accent">Send message</button>
+      </form>
+    </div>
+
+    <div class="contact-map ph-image" data-aos="fade-up" style="margin-top:48px;">
+      <span class="ph-image__label">MAP · 16:5 · OFFICE LOCATION · INTERACTIVE</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer__inner">
+    <div>
+      <div class="site-footer__brand">Elina Katkova</div>
+      <div class="site-footer__brand-role">Broker · Toronto · GTA</div>
+      <address class="site-footer__address">Royal LePage Signature Realty<br />1280 Finch Ave W, Suite 312<br />Toronto, ON M3J 3K6</address>
+    </div>
+    <div>
+      <div class="site-footer__col-title">Navigate</div>
+      <ul class="site-footer__menu"><li><a href="About - Cobalt.html">About</a></li><li><a href="Buy - Cobalt.html">Buy</a></li><li><a href="Sell - Cobalt.html">Sell</a></li><li><a href="Listings - Archive.html">Listings</a></li></ul>
+    </div>
+    <div>
+      <div class="site-footer__col-title">Discover</div>
+      <ul class="site-footer__menu"><li><a href="#">Neighbourhoods</a></li><li><a href="#">Market Insights</a></li><li><a href="#">Pre-Construction</a></li><li><a href="#">Commercial</a></li></ul>
+    </div>
+    <div>
+      <div class="site-footer__col-title">Contact</div>
+      <a href="tel:+14165550149" class="site-footer__phone">(416) 555 — 0149</a>
+      <a href="mailto:elina@elinakatkova.ca" class="site-footer__email">elina@elinakatkova.ca</a>
+      <ul class="site-footer__socials"><li><a href="#">IG</a></li><li><a href="#">FB</a></li><li><a href="#">LinkedIn</a></li></ul>
+    </div>
+  </div>
+  <div class="site-footer__legal">
+    <span>© 2026 Elina Katkova · Royal LePage Signature Realty</span>
+    <span class="site-footer__legal-links"><a href="#">Terms</a><a href="#">Privacy</a></span>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+(function(){
+  var header=document.querySelector('[data-site-header]');
+  if(header){var t=false;function u(){header.classList.toggle('is-scrolled',window.scrollY>8);t=false;}
+  window.addEventListener('scroll',function(){if(!t){requestAnimationFrame(u);t=true;}},{passive:true});u();}
+  if(typeof AOS==='undefined'){document.querySelectorAll('[data-aos]').forEach(function(el){el.classList.add('aos-animate');});}
+  else {
+    var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    AOS.init({duration:650,easing:'ease-out-cubic',once:true,offset:80,disable:reduced});
+  }
+})();
+</script>
+<script src="site-mobile-nav.js" defer></script>
+</body>
+</html>

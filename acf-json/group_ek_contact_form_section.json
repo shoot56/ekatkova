@@ -1,0 +1,56 @@
+{
+    "key": "group_ek_contact_form_section",
+    "title": "Block: Contact Form Section",
+    "fields": [
+        {
+            "key": "field_ekcf_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text"
+        },
+        {
+            "key": "field_ekcf_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis."
+        },
+        {
+            "key": "field_ekcf_body",
+            "label": "Body",
+            "name": "body",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_ekcf_variant",
+            "label": "Form Variant",
+            "name": "variant",
+            "type": "select",
+            "choices": {
+                "general": "General",
+                "buyer": "Buyer",
+                "valuation": "Valuation"
+            },
+            "default_value": "general",
+            "return_format": "value",
+            "instructions": "Maps to Site Settings CF7 form IDs: cf7_form_general, cf7_form_buyer, cf7_form_valuation."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/contact-form-section"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1749427200
+}

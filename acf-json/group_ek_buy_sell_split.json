@@ -1,0 +1,201 @@
+{
+    "key": "group_ek_buy_sell_split",
+    "title": "Block: Buy / Sell Split",
+    "fields": [
+        {
+            "key": "field_ekbss_tab_buy",
+            "label": "Buy Column",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_ekbss_buy_title",
+            "label": "Buy Title",
+            "name": "buy_title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "Buying in <em>the GTA</em>",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekbss_buy_body",
+            "label": "Buy Body",
+            "name": "buy_body",
+            "type": "textarea",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_ekbss_buy_list",
+            "label": "Buy List",
+            "name": "buy_list",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "table",
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add List Item",
+            "sub_fields": [
+                {
+                    "key": "field_ekbss_buy_list_item",
+                    "label": "Item",
+                    "name": "item",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_ekbss_buy_list"
+                }
+            ]
+        },
+        {
+            "key": "field_ekbss_buy_cta_label",
+            "label": "Buy CTA Label",
+            "name": "buy_cta_label",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "Start your search →",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekbss_buy_cta_url",
+            "label": "Buy CTA URL",
+            "name": "buy_cta_url",
+            "type": "url",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ekbss_tab_sell",
+            "label": "Sell Column",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_ekbss_sell_title",
+            "label": "Sell Title",
+            "name": "sell_title",
+            "type": "text",
+            "instructions": "Use <em> for italic emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "Selling for <em>more</em>",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekbss_sell_body",
+            "label": "Sell Body",
+            "name": "sell_body",
+            "type": "textarea",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_ekbss_sell_list",
+            "label": "Sell List",
+            "name": "sell_list",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "table",
+            "min": 0,
+            "max": 0,
+            "collapsed": "",
+            "button_label": "Add List Item",
+            "sub_fields": [
+                {
+                    "key": "field_ekbss_sell_list_item",
+                    "label": "Item",
+                    "name": "item",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_ekbss_sell_list"
+                }
+            ]
+        },
+        {
+            "key": "field_ekbss_sell_cta_label",
+            "label": "Sell CTA Label",
+            "name": "sell_cta_label",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "Get a free valuation →",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_ekbss_sell_cta_url",
+            "label": "Sell CTA URL",
+            "name": "sell_cta_url",
+            "type": "url",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek\/buy-sell-split"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1749456005
+}

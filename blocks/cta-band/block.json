@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/cta-band",
+	"title": "CTA Band",
+	"category": "ek_blocks",
+	"icon": "megaphone",
+	"description": "Call-to-action band with title and button.",
+	"keywords": [ "cta", "call to action", "button" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

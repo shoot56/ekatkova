@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/buy-sell-split",
+	"title": "Buy / Sell Split",
+	"category": "ek_blocks",
+	"icon": "columns",
+	"description": "Two-column buy and sell paths with lists and CTAs.",
+	"keywords": [ "buy", "sell", "split" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"postTypes": [ "page" ],
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"style": [ "file:./style.css" ]
+}

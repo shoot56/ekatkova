@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ek/contact-form-section",
+  "title": "Contact Form Section",
+  "category": "ek_blocks",
+  "icon": "email",
+  "description": "Contact copy with CF7 form and direct details.",
+  "keywords": ["contact", "form", "cf7"],
+  "acf": {
+    "mode": "preview",
+    "blockVersion": 3,
+    "renderTemplate": "block-render.php"
+  },
+  "supports": {
+    "anchor": true,
+    "align": false
+  },
+  "style": ["file:./style.css"]
+}

@@ -1,0 +1,117 @@
+{
+    "key": "group_ek_contact_page_grid",
+    "title": "Block: Contact Page Grid",
+    "fields": [
+        {
+            "key": "field_ekcp_blocks",
+            "label": "Info Blocks",
+            "name": "blocks",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Block",
+            "sub_fields": [
+                {
+                    "key": "field_ekcp_block_key",
+                    "label": "Key",
+                    "name": "key",
+                    "type": "text",
+                    "parent_repeater": "field_ekcp_blocks"
+                },
+                {
+                    "key": "field_ekcp_block_value",
+                    "label": "Value",
+                    "name": "value",
+                    "type": "textarea",
+                    "rows": 3,
+                    "parent_repeater": "field_ekcp_blocks"
+                },
+                {
+                    "key": "field_ekcp_block_is_link",
+                    "label": "Is Link",
+                    "name": "is_link",
+                    "type": "true_false",
+                    "ui": 1,
+                    "parent_repeater": "field_ekcp_blocks"
+                }
+            ]
+        },
+        {
+            "key": "field_ekcp_hours",
+            "label": "Hours",
+            "name": "hours",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_ekcp_languages",
+            "label": "Languages",
+            "name": "languages",
+            "type": "text"
+        },
+        {
+            "key": "field_ekcp_socials",
+            "label": "Socials",
+            "name": "socials",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Social",
+            "sub_fields": [
+                {
+                    "key": "field_ekcp_social_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "parent_repeater": "field_ekcp_socials"
+                },
+                {
+                    "key": "field_ekcp_social_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "url",
+                    "parent_repeater": "field_ekcp_socials"
+                }
+            ]
+        },
+        {
+            "key": "field_ekcp_show_map",
+            "label": "Show Map",
+            "name": "show_map",
+            "type": "true_false",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_ekcp_map_embed",
+            "label": "Map Embed",
+            "name": "map_embed",
+            "type": "textarea",
+            "rows": 4,
+            "instructions": "Google Maps embed URL or full iframe HTML.",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_ekcp_show_map",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/contact-page-grid"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1749427200
+}

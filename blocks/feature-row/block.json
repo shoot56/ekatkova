@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/feature-row",
+	"title": "Feature Row",
+	"category": "ek_blocks",
+	"icon": "columns",
+	"description": "Two-column feature with image, copy, and list.",
+	"keywords": [ "feature", "split", "image" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

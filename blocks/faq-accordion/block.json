@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/faq-accordion",
+	"title": "FAQ Accordion",
+	"category": "ek_blocks",
+	"icon": "editor-help",
+	"description": "FAQ section with details/summary accordion items.",
+	"keywords": [ "faq", "accordion", "questions" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"postTypes": [ "page" ],
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"style": [ "file:./style.css" ]
+}
