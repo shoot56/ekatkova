@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# WP-CLI wrapper for elinakatkova.local (Local WP)
+# Usage from theme root: ./bin/wp plugin list
+# Usage from anywhere: /path/to/themes/ekatkova/bin/wp theme list
+
+set -euo pipefail
+
+THEME_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+WP_PATH="$(cd "${THEME_DIR}/../../.." && pwd)"
+SITE_ROOT="$(cd "${WP_PATH}/../.." && pwd)"
+SITES_JSON="${HOME}/Library/Application Support/Local/sites.json"
+LOCAL_WP="${LOCAL_WP_CLI:-/Applications/Local.app/Contents/Resources/extraResources/bin/wp-cli/posix/wp}"
+
+if [[ ! -f "${WP_PATH}/wp-config.php" ]]; then
+	echo "wp: WordPress not found at ${WP_PATH}" >&2
+	exit 1
+fi
+
+if [[ ! -f "${LOCAL_WP}" ]]; then
+	echo "wp: Local WP-CLI not found at ${LOCAL_WP}" >&2
+	exit 1
+fi
+
+SITE_ID=""
+PHP_VERSION=""
+if [[ -f "${SITES_JSON}" ]]; then
+	read -r SITE_ID PHP_VERSION < <(
+		python3 - "${SITES_JSON}" "${SITE_ROOT}" <<'PY'
+import json, os, sys
+sites_path, site_root = sys.argv[1], os.path.realpath(sys.argv[2])
+with open(sites_path, encoding="utf-8") as f:
+    sites = json.load(f)
+for sid, site in sites.items():
+    path = os.path.realpath(os.path.expanduser(site.get("path", "")))
+    if path == site_root or site.get("name") == "elinakatkova":
+        php = site.get("services", {}).get("php", {}).get("version", "8.2.29")
+        print(sid, php)
+        break
+PY
+	)
+fi
+
+SITE_ID="${SITE_ID:-pJcLQUuTY}"
+PHP_VERSION="${PHP_VERSION:-8.2.29}"
+
+RUN_DIR="${HOME}/Library/Application Support/Local/run/${SITE_ID}"
+PHP_BIN=""
+for candidate in \
+	"${HOME}/Library/Application Support/Local/lightning-services/php-${PHP_VERSION}"*/bin/darwin/bin/php \
+	; do
+	if [[ -x "${candidate}" ]]; then
+		PHP_BIN="${candidate}"
+		break
+	fi
+done
+
+if [[ -z "${PHP_BIN}" ]]; then
+	echo "wp: Local PHP ${PHP_VERSION} not found. Start the site in Local." >&2
+	exit 1
+fi
+
+PHP_INI="${RUN_DIR}/conf/php/php.ini"
+if [[ ! -f "${PHP_INI}" ]]; then
+	echo "wp: ${PHP_INI} missing. Start elinakatkova in Local." >&2
+	exit 1
+fi
+
+export MYSQL_HOME="${RUN_DIR}/conf/mysql"
+
+exec "${PHP_BIN}" -c "${PHP_INI}" "${LOCAL_WP}" --path="${WP_PATH}" "$@"
