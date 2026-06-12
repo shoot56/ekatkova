@@ -48,6 +48,22 @@ function ekatkova_setup() {
 }
 add_action( 'after_setup_theme', 'ekatkova_setup' );
 
+/**
+ * Editor iframe styles for block previews (scoped to .editor-styles-wrapper).
+ *
+ * @see https://developer.wordpress.org/reference/functions/add_editor_style/
+ */
+function ekatkova_editor_styles() {
+	add_editor_style(
+		array(
+			'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap',
+			'css/style.css',
+			'css/editor-canvas.css',
+		)
+	);
+}
+add_action( 'after_setup_theme', 'ekatkova_editor_styles', 20 );
+
 require get_template_directory() . '/inc/scripts.php';
 require get_template_directory() . '/inc/template-tags.php';
 require get_template_directory() . '/inc/template-functions.php';

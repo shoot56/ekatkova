@@ -1,0 +1,34 @@
+/**
+ * Block editor canvas — loaded via add_editor_style() (iframe only).
+ * WordPress scopes every selector under .editor-styles-wrapper.
+ */
+
+.editor-styles-wrapper {
+	background: var(--bg-base, #fafaf7);
+	color: var(--fg-default, #0f121a);
+	font-family: 'Jost', system-ui, sans-serif;
+}
+
+.editor-styles-wrapper .wp-block[data-type^="ek/"] {
+	max-width: none;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+.editor-styles-wrapper .wp-block[data-type^="ek/"] + .wp-block[data-type^="ek/"] {
+	margin-top: 0;
+}
+
+.editor-styles-wrapper .acf-block-preview,
+.editor-styles-wrapper .acf-block-body {
+	margin: 0;
+	padding: 0;
+}
+
+.editor-styles-wrapper .ph-image {
+	min-height: 120px;
+}
+
+.editor-styles-wrapper .section--dark {
+	color: var(--fg-on-dark);
+}

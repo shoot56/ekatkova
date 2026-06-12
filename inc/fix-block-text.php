@@ -86,12 +86,21 @@ foreach ( array_filter( $page_ids ) as $page_id ) {
 		$new_content .= serialize_block( $block );
 	}
 
-	wp_update_post(
-		array(
-			'ID'           => $page_id,
-			'post_content' => $new_content,
-		)
+	global $wpdb;
+	$updated = $wpdb->update(
+		$wpdb->posts,
+		array( 'post_content' => $new_content ),
+		array( 'ID' => $page_id ),
+		array( '%s' ),
+		array( '%d' )
 	);
+
+	if ( false === $updated ) {
+		echo "Failed to save page ID $page_id\n";
+		continue;
+	}
+
+	clean_post_cache( $page_id );
 
 	$fixed_pages++;
 	echo "Fixed block text on page ID $page_id\n";

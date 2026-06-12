@@ -1,0 +1,34 @@
+/**
+ * Block editor admin chrome — loaded via enqueue_block_editor_assets only.
+ * Do not put frontend theme globals (body, *, .container) here.
+ */
+
+.block-editor-block-list__block[data-type^="ek/"] {
+	max-width: none;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+.block-editor-block-list__layout .wp-block[data-type^="ek/"] + .wp-block[data-type^="ek/"] {
+	margin-top: 0;
+}
+
+.acf-block-component[data-type^="ek/"] .acf-block-preview,
+.acf-block-component[data-type^="ek/"] .acf-block-body {
+	margin: 0;
+	padding: 0;
+}
+
+.acf-block-component[data-type^="ek/"] .acf-block-fields {
+	border-top: 1px solid #dddfe4;
+}
+
+.acf-block-preview .ph-image,
+.acf-block-body .ph-image {
+	min-height: 120px;
+}
+
+.acf-block-preview .section--dark,
+.acf-block-body .section--dark {
+	color: var(--fg-on-dark, #fafaf7);
+}

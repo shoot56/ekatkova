@@ -6,28 +6,52 @@
  */
 
 /**
- * Enqueue front-end assets.
+ * Register shared theme styles (frontend only).
  */
-function ekatkova_enqueue_assets() {
+function ekatkova_register_base_styles() {
 	$uri  = get_template_directory_uri();
 	$path = get_template_directory();
 
-	wp_enqueue_style(
-		'ekatkova-fonts',
-		'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap',
-		array(),
-		null
-	);
+	if ( ! wp_style_is( 'ekatkova-fonts', 'registered' ) ) {
+		wp_register_style(
+			'ekatkova-fonts',
+			'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap',
+			array(),
+			null
+		);
+	}
 
 	$style_path = $path . '/css/style.css';
-	if ( file_exists( $style_path ) ) {
-		wp_enqueue_style(
+	if ( file_exists( $style_path ) && ! wp_style_is( 'ekatkova-style', 'registered' ) ) {
+		wp_register_style(
 			'ekatkova-style',
 			$uri . '/css/style.css',
 			array( 'ekatkova-fonts' ),
 			filemtime( $style_path )
 		);
 	}
+}
+
+/**
+ * Enqueue fonts and global theme CSS.
+ */
+function ekatkova_enqueue_base_styles() {
+	ekatkova_register_base_styles();
+	wp_enqueue_style( 'ekatkova-fonts' );
+
+	if ( wp_style_is( 'ekatkova-style', 'registered' ) ) {
+		wp_enqueue_style( 'ekatkova-style' );
+	}
+}
+
+/**
+ * Enqueue front-end assets.
+ */
+function ekatkova_enqueue_assets() {
+	ekatkova_enqueue_base_styles();
+
+	$uri  = get_template_directory_uri();
+	$path = get_template_directory();
 
 	wp_enqueue_style(
 		'aos',
@@ -100,6 +124,24 @@ function ekatkova_enqueue_assets() {
 	}
 }
 add_action( 'wp_enqueue_scripts', 'ekatkova_enqueue_assets' );
+
+/**
+ * Minimal admin chrome tweaks for ek/* blocks in Gutenberg (not global theme CSS).
+ */
+function ekatkova_enqueue_block_editor_assets() {
+	$path = get_template_directory() . '/css/editor-admin.css';
+	if ( ! file_exists( $path ) ) {
+		return;
+	}
+
+	wp_enqueue_style(
+		'ekatkova-editor-admin',
+		get_template_directory_uri() . '/css/editor-admin.css',
+		array( 'wp-edit-blocks' ),
+		filemtime( $path )
+	);
+}
+add_action( 'enqueue_block_editor_assets', 'ekatkova_enqueue_block_editor_assets' );
 
 /**
  * Keep block styles as linked files.
