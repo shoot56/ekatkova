@@ -1,3 +1,22 @@
+# Dependencies
 node_modules/
+
+# OS / logs
 .DS_Store
 *.log
+
+# Local dev only (Local WP WP-CLI wrapper)
+bin/
+
+# Design prototypes — not used at runtime
+prototypes/
+
+# SCSS sources — theme ships compiled css/style.css and blocks/*/style.css
+scss/
+**/*.scss
+
+# One-time import images — after setup, media lives in wp-content/uploads
+assets/import/
+
+# Internal dev notes
+THEME-BLUEPRINT.md
