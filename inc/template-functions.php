@@ -55,3 +55,13 @@ function ekatkova_body_classes( $classes ) {
 	return $classes;
 }
 add_filter( 'body_class', 'ekatkova_body_classes' );
+
+/**
+ * Disable CF7 autop so custom contact__field grid markup is preserved.
+ *
+ * @return bool
+ */
+function ekatkova_wpcf7_disable_autop() {
+	return false;
+}
+add_filter( 'wpcf7_autop_or_not', 'ekatkova_wpcf7_disable_autop' );

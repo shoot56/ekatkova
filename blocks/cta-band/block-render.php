@@ -35,7 +35,7 @@ $button_url   = (string) get_field( 'button_url' );
 	<div class="container">
 		<div class="cta-band">
 			<?php if ( $title ) : ?>
-				<h2 class="cta-band__title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+				<h2 class="cta-band__title"><?php echo ekatkova_render_title( $title ); ?></h2>
 			<?php endif; ?>
 
 			<?php if ( $button_label && $button_url ) : ?>

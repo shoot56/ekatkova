@@ -74,10 +74,10 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 				<?php if ( $eyebrow || $title ) : ?>
 					<div>
 						<?php if ( $eyebrow ) : ?>
-							<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+							<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 						<?php endif; ?>
 						<?php if ( $title ) : ?>
-							<h2 class="section-title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+							<h2 class="section-title"><?php echo ekatkova_render_title( $title ); ?></h2>
 						<?php endif; ?>
 					</div>
 				<?php endif; ?>

@@ -137,7 +137,7 @@ get_header();
 
 <?php
 $cta_title = ekatkova_option( 'listings_cta_title', 'Not finding what you need?' );
-$cta_btn   = ekatkova_option( 'listings_cta_button', 'Tell us what you are looking for' );
+$cta_btn   = ekatkova_option( 'listings_cta_button', "Tell us what you're looking for" );
 $cta_url   = ekatkova_option( 'contact_page', home_url( '/contact/' ) );
 ?>
 <aside class="site-cta-strip">

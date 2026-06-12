@@ -55,16 +55,16 @@ $image_alt  = is_array( $image ) && ! empty( $image['alt'] ) ? (string) $image['
 			</div>
 			<div class="about-snippet__copy">
 				<?php if ( $eyebrow ) : ?>
-					<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+					<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 				<?php endif; ?>
 				<?php if ( $quote ) : ?>
-					<p class="about-snippet__quote"><?php echo esc_html( $quote ); ?></p>
+					<p class="about-snippet__quote"><?php echo ekatkova_render_text( $quote ); ?></p>
 				<?php endif; ?>
 				<?php if ( $body ) : ?>
-					<p class="about-snippet__body"><?php echo esc_html( $body ); ?></p>
+					<p class="about-snippet__body"><?php echo ekatkova_render_text( $body ); ?></p>
 				<?php endif; ?>
 				<?php if ( $signature ) : ?>
-					<p class="about-snippet__sig"><?php echo esc_html( $signature ); ?></p>
+					<p class="about-snippet__sig"><?php echo ekatkova_render_text( $signature ); ?></p>
 				<?php endif; ?>
 				<?php if ( $cta_label && $cta_url ) : ?>
 					<a href="<?php echo esc_url( $cta_url ); ?>" class="about-snippet__cta btn btn--secondary"><?php echo esc_html( $cta_label ); ?></a>

@@ -39,11 +39,11 @@ $trust_stats = get_field( 'trust_stats' );
 		<div class="hero__grid">
 			<div class="hero__left">
 				<?php if ( $eyebrow ) : ?>
-					<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+					<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 				<?php endif; ?>
 
 				<?php if ( $title ) : ?>
-					<h1 class="hero__title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h1>
+					<h1 class="hero__title"><?php echo ekatkova_render_title( $title ); ?></h1>
 				<?php endif; ?>
 
 				<?php if ( $lead ) : ?>

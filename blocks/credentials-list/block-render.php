@@ -36,10 +36,10 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 					?>
 					<li>
 						<?php if ( $key ) : ?>
-							<span class="creds__k"><?php echo esc_html( $key ); ?></span>
+							<span class="creds__k"><?php echo ekatkova_render_text( $key ); ?></span>
 						<?php endif; ?>
 						<?php if ( $value ) : ?>
-							<span class="creds__v"><?php echo esc_html( $value ); ?></span>
+							<span class="creds__v"><?php echo ekatkova_render_text( $value ); ?></span>
 						<?php endif; ?>
 					</li>
 				<?php endwhile; ?>

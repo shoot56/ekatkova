@@ -38,7 +38,7 @@ if ( ! $dropcap ) {
 
 $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $section_classes ) );
 
-$content = (string) get_field( 'content' );
+$content = ekatkova_decode_block_text( (string) get_field( 'content' ) );
 ?>
 <section id="<?php echo esc_attr( $id ); ?>" <?php echo $wrapper_attributes; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 	<div class="container">

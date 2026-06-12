@@ -40,10 +40,10 @@ $wrapper_attributes = get_block_wrapper_attributes(
 	<div class="site-cta-strip__inner">
 		<div>
 			<?php if ( $eyebrow ) : ?>
-				<span class="site-cta-strip__eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+				<span class="site-cta-strip__eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 			<?php endif; ?>
 			<?php if ( $title ) : ?>
-				<h2 id="<?php echo esc_attr( $title_id ); ?>" class="site-cta-strip__title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+				<h2 id="<?php echo esc_attr( $title_id ); ?>" class="site-cta-strip__title"><?php echo ekatkova_render_title( $title ); ?></h2>
 			<?php endif; ?>
 		</div>
 		<?php if ( $button_label && $button_url ) : ?>

@@ -43,10 +43,10 @@ $ekatkova_render_split_col = function ( $num, $title, $body, $list_field, $cta_l
 			<span class="split__num"><?php echo esc_html( $num ); ?></span>
 		<?php endif; ?>
 		<?php if ( $title ) : ?>
-			<h3 class="split__title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h3>
+			<h3 class="split__title"><?php echo ekatkova_render_title( $title ); ?></h3>
 		<?php endif; ?>
 		<?php if ( $body ) : ?>
-			<p class="split__body"><?php echo esc_html( $body ); ?></p>
+			<p class="split__body"><?php echo ekatkova_render_text( $body ); ?></p>
 		<?php endif; ?>
 		<?php if ( have_rows( $list_field ) ) : ?>
 			<ul class="split__list">
@@ -58,7 +58,7 @@ $ekatkova_render_split_col = function ( $num, $title, $body, $list_field, $cta_l
 						continue;
 					}
 					?>
-					<li><?php echo esc_html( $item ); ?></li>
+					<li><?php echo ekatkova_render_text( $item ); ?></li>
 				<?php endwhile; ?>
 			</ul>
 		<?php endif; ?>

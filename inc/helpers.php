@@ -202,6 +202,64 @@ function ekatkova_title_kses() {
 }
 
 /**
+ * Decode broken JSON unicode literals stored as plain text (u003c → <).
+ *
+ * @param string $text Field value.
+ * @return string
+ */
+function ekatkova_decode_block_text( $text ) {
+	$text = (string) $text;
+
+	if ( strpos( $text, 'u00' ) !== false ) {
+		$text = preg_replace_callback(
+			'/u([0-9a-fA-F]{4})/',
+			static function ( $matches ) {
+				return mb_convert_encoding( pack( 'n', hexdec( $matches[1] ) ), 'UTF-8', 'UTF-16BE' );
+			},
+			$text
+		);
+	}
+
+	$text = str_replace( array( '\\n', '\n' ), "\n", $text );
+
+	// Restore newlines when JSON stripping removed the backslash from \n.
+	$text = preg_replace( '/([a-zA-Z])n(\d)/', '$1' . "\n" . '$2', $text );
+	$text = preg_replace( '/(\d)n([A-Z])/', '$1' . "\n" . '$2', $text );
+
+	return $text;
+}
+
+/**
+ * Render a block title with emphasis tags.
+ *
+ * @param string $title Title field.
+ * @return string
+ */
+function ekatkova_render_title( $title ) {
+	return wp_kses( ekatkova_decode_block_text( $title ), ekatkova_title_kses() );
+}
+
+/**
+ * Render plain block text with decoded entities.
+ *
+ * @param string $text Text field.
+ * @return string
+ */
+function ekatkova_render_text( $text ) {
+	return esc_html( ekatkova_decode_block_text( $text ) );
+}
+
+/**
+ * Render multiline block text with decoded newlines.
+ *
+ * @param string $text Text field.
+ * @return string
+ */
+function ekatkova_render_multiline_text( $text ) {
+	return nl2br( esc_html( ekatkova_decode_block_text( $text ) ), false );
+}
+
+/**
  * Nav fallback for header.
  */
 function ekatkova_header_nav_fallback() {

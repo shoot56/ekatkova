@@ -45,13 +45,13 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 		<div class="contact">
 			<div class="contact__copy">
 				<?php if ( $eyebrow ) : ?>
-					<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+					<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 				<?php endif; ?>
 				<?php if ( $title ) : ?>
-					<h2 class="section-title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+					<h2 class="section-title"><?php echo ekatkova_render_title( $title ); ?></h2>
 				<?php endif; ?>
 				<?php if ( $body ) : ?>
-					<p class="section-sub"><?php echo esc_html( $body ); ?></p>
+					<p class="section-sub"><?php echo ekatkova_render_text( $body ); ?></p>
 				<?php endif; ?>
 
 				<?php if ( $phone || $email ) : ?>

@@ -32,10 +32,10 @@ $title   = (string) get_field( 'title' );
 		<?php if ( $eyebrow || $title ) : ?>
 			<div class="section__head">
 				<?php if ( $eyebrow ) : ?>
-					<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+					<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 				<?php endif; ?>
 				<?php if ( $title ) : ?>
-					<h2 class="section-title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+					<h2 class="section-title"><?php echo ekatkova_render_title( $title ); ?></h2>
 				<?php endif; ?>
 			</div>
 		<?php endif; ?>
@@ -53,7 +53,7 @@ $title   = (string) get_field( 'title' );
 					?>
 					<details class="faq__item"<?php echo $is_open ? ' open' : ''; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 						<?php if ( $question ) : ?>
-							<summary><?php echo esc_html( $question ); ?></summary>
+							<summary><?php echo ekatkova_render_text( $question ); ?></summary>
 						<?php endif; ?>
 						<?php if ( $answer ) : ?>
 							<div class="faq__body"><?php echo wp_kses_post( $answer ); ?></div>

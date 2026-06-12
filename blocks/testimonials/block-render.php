@@ -87,10 +87,10 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 			<div class="section__head section__head--row">
 				<div>
 					<?php if ( $eyebrow ) : ?>
-						<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+						<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 					<?php endif; ?>
 					<?php if ( $title ) : ?>
-						<h2 class="section-title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+						<h2 class="section-title"><?php echo ekatkova_render_title( $title ); ?></h2>
 					<?php endif; ?>
 				</div>
 			</div>
@@ -103,14 +103,14 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 						<?php continue; ?>
 					<?php endif; ?>
 					<article class="testimonial">
-						<p class="testimonial__quote"><?php echo esc_html( wp_strip_all_tags( $item['quote'] ) ); ?></p>
+						<p class="testimonial__quote"><?php echo ekatkova_render_text( wp_strip_all_tags( $item['quote'] ) ); ?></p>
 						<?php if ( ! empty( $item['name'] ) || ! empty( $item['where'] ) ) : ?>
 							<div class="testimonial__author">
 								<?php if ( ! empty( $item['name'] ) ) : ?>
-									<span class="testimonial__name"><?php echo esc_html( $item['name'] ); ?></span>
+									<span class="testimonial__name"><?php echo ekatkova_render_text( $item['name'] ); ?></span>
 								<?php endif; ?>
 								<?php if ( ! empty( $item['where'] ) ) : ?>
-									<span class="testimonial__where"><?php echo esc_html( $item['where'] ); ?></span>
+									<span class="testimonial__where"><?php echo ekatkova_render_text( $item['where'] ); ?></span>
 								<?php endif; ?>
 							</div>
 						<?php endif; ?>

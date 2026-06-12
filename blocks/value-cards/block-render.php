@@ -32,10 +32,10 @@ $title   = (string) get_field( 'title' );
 		<?php if ( $eyebrow || $title ) : ?>
 			<div class="section__head">
 				<?php if ( $eyebrow ) : ?>
-					<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+					<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 				<?php endif; ?>
 				<?php if ( $title ) : ?>
-					<h2 class="section-title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+					<h2 class="section-title"><?php echo ekatkova_render_title( $title ); ?></h2>
 				<?php endif; ?>
 			</div>
 		<?php endif; ?>
@@ -54,10 +54,10 @@ $title   = (string) get_field( 'title' );
 							<span class="value-card__k"><?php echo esc_html( $card_key ); ?></span>
 						<?php endif; ?>
 						<?php if ( $card_title ) : ?>
-							<h3 class="value-card__title"><?php echo esc_html( $card_title ); ?></h3>
+							<h3 class="value-card__title"><?php echo ekatkova_render_title( $card_title ); ?></h3>
 						<?php endif; ?>
 						<?php if ( $card_body ) : ?>
-							<p class="value-card__body"><?php echo esc_html( $card_body ); ?></p>
+							<p class="value-card__body"><?php echo ekatkova_render_text( $card_body ); ?></p>
 						<?php endif; ?>
 					</div>
 				<?php endwhile; ?>

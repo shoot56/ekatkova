@@ -65,6 +65,25 @@ if ( 'manual' === $source ) {
 		$listing_ids = $query->posts;
 	}
 	wp_reset_postdata();
+
+	if ( 'featured' === $source && count( $listing_ids ) < $count ) {
+		$fallback = new WP_Query(
+			array(
+				'post_type'      => 'listing',
+				'post_status'    => 'publish',
+				'posts_per_page' => $count,
+				'post__not_in'   => $listing_ids,
+				'orderby'        => 'date',
+				'order'          => 'DESC',
+				'fields'         => 'ids',
+				'no_found_rows'  => true,
+			)
+		);
+		if ( $fallback->have_posts() ) {
+			$listing_ids = array_slice( array_merge( $listing_ids, $fallback->posts ), 0, $count );
+		}
+		wp_reset_postdata();
+	}
 }
 
 $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes ) );
@@ -76,10 +95,10 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 				<?php if ( $eyebrow || $title ) : ?>
 					<div>
 						<?php if ( $eyebrow ) : ?>
-							<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+							<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 						<?php endif; ?>
 						<?php if ( $title ) : ?>
-							<h2 class="section-title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+							<h2 class="section-title"><?php echo ekatkova_render_title( $title ); ?></h2>
 						<?php endif; ?>
 					</div>
 				<?php endif; ?>

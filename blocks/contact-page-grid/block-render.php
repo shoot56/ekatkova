@@ -73,7 +73,7 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 								?>
 								<a href="<?php echo esc_url( $href ); ?>" class="contact-block__big"><?php echo esc_html( $value ); ?></a>
 							<?php else : ?>
-								<span class="contact-block__v"><?php echo nl2br( esc_html( $value ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+								<span class="contact-block__v"><?php echo ekatkova_render_multiline_text( $value ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 							<?php endif; ?>
 						</div>
 					<?php endforeach; ?>
@@ -82,7 +82,7 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' => $classes )
 				<?php if ( $hours ) : ?>
 					<div class="contact-block">
 						<span class="contact-block__k"><?php esc_html_e( 'Hours', 'ekatkova' ); ?></span>
-						<span class="contact-block__v"><?php echo nl2br( esc_html( $hours ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+						<span class="contact-block__v"><?php echo ekatkova_render_multiline_text( $hours ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 					</div>
 				<?php endif; ?>
 

@@ -39,10 +39,10 @@ if ( '3' === $columns ) {
 		<?php if ( $eyebrow || $title ) : ?>
 			<div class="section__head">
 				<?php if ( $eyebrow ) : ?>
-					<span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+					<span class="eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 				<?php endif; ?>
 				<?php if ( $title ) : ?>
-					<h2 class="section-title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h2>
+					<h2 class="section-title"><?php echo ekatkova_render_title( $title ); ?></h2>
 				<?php endif; ?>
 			</div>
 		<?php endif; ?>
@@ -61,10 +61,10 @@ if ( '3' === $columns ) {
 							<span class="process-step__num"><?php echo esc_html( $step_number ); ?></span>
 						<?php endif; ?>
 						<?php if ( $step_title ) : ?>
-							<h3 class="process-step__title"><?php echo esc_html( $step_title ); ?></h3>
+							<h3 class="process-step__title"><?php echo ekatkova_render_title( $step_title ); ?></h3>
 						<?php endif; ?>
 						<?php if ( $step_body ) : ?>
-							<p class="process-step__body"><?php echo esc_html( $step_body ); ?></p>
+							<p class="process-step__body"><?php echo ekatkova_render_text( $step_body ); ?></p>
 						<?php endif; ?>
 					</div>
 				<?php endwhile; ?>

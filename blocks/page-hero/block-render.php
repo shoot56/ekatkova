@@ -47,11 +47,11 @@ $cta2_url   = (string) get_field( 'cta2_url' );
 			<div class="page-hero__grid">
 				<div class="page-hero__copy">
 					<?php if ( $eyebrow ) : ?>
-						<span class="eyebrow page-hero__eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+						<span class="eyebrow page-hero__eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 					<?php endif; ?>
 
 					<?php if ( $title ) : ?>
-						<h1 class="page-hero__title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h1>
+						<h1 class="page-hero__title"><?php echo ekatkova_render_title( $title ); ?></h1>
 					<?php endif; ?>
 
 					<?php if ( $lead ) : ?>
@@ -89,11 +89,11 @@ $cta2_url   = (string) get_field( 'cta2_url' );
 		<?php else : ?>
 			<div class="page-hero__copy">
 				<?php if ( $eyebrow ) : ?>
-					<span class="eyebrow page-hero__eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
+					<span class="eyebrow page-hero__eyebrow"><?php echo ekatkova_render_text( $eyebrow ); ?></span>
 				<?php endif; ?>
 
 				<?php if ( $title ) : ?>
-					<h1 class="page-hero__title"><?php echo wp_kses( $title, ekatkova_title_kses() ); ?></h1>
+					<h1 class="page-hero__title"><?php echo ekatkova_render_title( $title ); ?></h1>
 				<?php endif; ?>
 
 				<?php if ( $lead ) : ?>
