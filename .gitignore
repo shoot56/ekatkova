@@ -11,10 +11,6 @@ bin/
 # Design prototypes — not used at runtime
 prototypes/
 
-# SCSS sources — theme ships compiled css/style.css and blocks/*/style.css
-scss/
-**/*.scss
-
 # One-time import images — after setup, media lives in wp-content/uploads
 assets/import/
 
