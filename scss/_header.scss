@@ -1,1 +1,90 @@
-// Header styles are in css/style.css (from prototypes).
+// Header + mobile nav — mirrored in css/style.css
+
+/* ─── Header ──────────────────────────────────────────────── */
+.site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--bg-base);
+    border-bottom: 1px solid var(--border-default);
+    transition: box-shadow var(--ease);
+}
+.site-header.is-scrolled { box-shadow: 0 1px 12px rgba(15,18,26,.06); }
+.site-header__inner {
+    height: var(--header-h);
+    padding: 0 var(--container-pad);
+    max-width: var(--container-max); margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.site-header__brand { display: inline-flex; align-items: baseline; gap: 12px; text-decoration: none; color: var(--fg-default); line-height: 1; }
+.site-header__brand-name { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 400; letter-spacing: 0.005em; }
+.site-header__brand-role { font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent-secondary); }
+.site-header__nav { display: flex; align-items: center; gap: 32px; }
+.site-nav { list-style: none; margin: 0; padding: 0; display: flex; gap: 32px; }
+.site-nav a { font-family: 'Jost', sans-serif; font-size: 13px; color: var(--fg-default); text-decoration: none; letter-spacing: 0.02em; transition: color var(--ease); position: relative; padding-bottom: 2px; }
+.site-nav a:hover { color: var(--accent-primary); }
+.site-nav .current-menu-item > a { color: var(--accent-primary); }
+.site-nav .current-menu-item > a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: var(--accent-primary); }
+.site-header__contact-pill { font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; color: var(--fg-default); padding: 10px 20px; border: 1px solid var(--fg-default); transition: background var(--ease), color var(--ease); margin-left: 8px; }
+.site-header__contact-pill:hover { background: var(--fg-default); color: var(--bg-base); }
+
+/* ═══════════════════════════════════════════════════════════════
+   MOBILE NAV — hamburger + full-screen overlay.
+   Button + overlay are injected by site-mobile-nav.js from the
+   existing .site-header__nav, so no per-page markup is needed.
+   ═══════════════════════════════════════════════════════════════ */
+.site-header__menu-toggle {
+    display: none;
+    background: transparent; border: 0; padding: 10px; margin: 0 -10px 0 0;
+    cursor: pointer; align-items: center; color: var(--fg-default);
+    -webkit-tap-highlight-color: transparent;
+}
+.site-header__menu-toggle-bars { display: inline-flex; flex-direction: column; gap: 5px; }
+.site-header__menu-toggle-bars span {
+    display: block; width: 24px; height: 1.5px; background: var(--fg-default);
+    transition: transform var(--ease), opacity var(--ease);
+}
+body.kk-menu-open .site-header__menu-toggle-bars span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+body.kk-menu-open .site-header__menu-toggle-bars span:nth-child(2) { opacity: 0; }
+body.kk-menu-open .site-header__menu-toggle-bars span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+.site-mobile-menu {
+    position: fixed; inset: 0; z-index: 60;
+    background: var(--bg-base);
+    display: flex; flex-direction: column;
+    padding: 0 var(--container-pad);
+    opacity: 0; pointer-events: none;
+    transition: opacity var(--ease);
+    overflow-y: auto;
+}
+.site-mobile-menu[hidden] { display: none; }
+body.kk-menu-open .site-mobile-menu { opacity: 1; pointer-events: auto; }
+.site-mobile-menu__head {
+    height: var(--header-h-mobile, 60px);
+    display: flex; align-items: center; justify-content: space-between;
+    border-bottom: 1px solid var(--border-default);
+    margin: 0 calc(-1 * var(--container-pad)); padding: 0 var(--container-pad);
+    flex-shrink: 0;
+}
+.site-mobile-menu__brand { font-family: 'Fraunces', serif; font-size: 18px; font-weight: 400; color: var(--fg-default); letter-spacing: 0.005em; }
+.site-mobile-menu__close { background: transparent; border: 0; padding: 8px 12px; margin-right: -12px; font-family: 'Jost', sans-serif; font-size: 28px; line-height: 1; color: var(--fg-default); cursor: pointer; }
+.site-mobile-menu__nav { list-style: none; margin: 40px 0 0; padding: 0; }
+.site-mobile-menu__nav li { border-bottom: 1px solid var(--border-default); }
+.site-mobile-menu__nav a { display: block; padding: 18px 0; font-family: 'Fraunces', serif; font-size: 28px; font-weight: 400; color: var(--fg-default); text-decoration: none; letter-spacing: -0.005em; transition: color var(--ease); }
+.site-mobile-menu__nav a:hover, .site-mobile-menu__nav .current-menu-item a { color: var(--accent-primary); }
+.site-mobile-menu__contact { margin-top: auto; padding: 36px 0; display: flex; flex-direction: column; gap: 16px; border-top: 1px solid var(--border-default); }
+.site-mobile-menu__phone { font-family: 'Fraunces', serif; font-size: 30px; color: var(--accent-primary); text-decoration: none; font-weight: 400; letter-spacing: -0.01em; }
+.site-mobile-menu__cta { align-self: flex-start; font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; color: var(--bg-base); background: var(--accent-primary); padding: 16px 28px; }
+
+/* ─── Header responsive ─────────────────────────────────── */
+@media (max-width: 1100px) {
+    .site-nav { gap: 22px; }
+    .site-header__nav { gap: 22px; }
+}
+@media (max-width: 991px) {
+    .site-header__nav { display: none; }
+    .site-header__menu-toggle { display: inline-flex; }
+}
+@media (max-width: 767px) {
+    .site-header__inner { height: var(--header-h-mobile, 60px); }
+    .site-header__brand-role { display: none; }
+    .site-header__brand-name { font-size: 19px; }
+}

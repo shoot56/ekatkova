@@ -16,3 +16,6 @@ assets/import/
 
 # Internal dev notes
 THEME-BLUEPRINT.md
+
+# CSS backups (created before recompiling SCSS)
+*.css.bak
