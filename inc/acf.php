@@ -92,3 +92,21 @@ function ekatkova_register_blocks() {
 	}
 }
 add_action( 'acf/init', 'ekatkova_register_blocks' );
+
+/**
+ * Legacy ACF group from a previous site build — conflicts with Listing Details.
+ *
+ * @param array $field_groups Field groups.
+ * @return array
+ */
+function ekatkova_exclude_legacy_listing_field_group( $field_groups ) {
+	return array_values(
+		array_filter(
+			$field_groups,
+			static function ( $group ) {
+				return 'group_59317943dd1b5' !== ( $group['key'] ?? '' );
+			}
+		)
+	);
+}
+add_filter( 'acf/get_field_groups', 'ekatkova_exclude_legacy_listing_field_group' );

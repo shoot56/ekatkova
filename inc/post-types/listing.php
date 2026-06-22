@@ -61,3 +61,19 @@ function ekatkova_register_listing_cpt() {
 		)
 	);
 }
+
+/**
+ * Listings use classic ACF meta boxes, not the block editor.
+ *
+ * @param bool   $use_block_editor Whether the post type uses the block editor.
+ * @param string $post_type        Post type slug.
+ * @return bool
+ */
+function ekatkova_listing_use_block_editor( $use_block_editor, $post_type ) {
+	if ( 'listing' === $post_type ) {
+		return false;
+	}
+	return $use_block_editor;
+}
+add_filter( 'use_block_editor_for_post_type', 'ekatkova_listing_use_block_editor', 10, 2 );
+

@@ -1,12 +1,28 @@
 // Base reset — mirrored in css/style.css
-* { box-sizing: border-box; }
-html, body { margin: 0; padding: 0; }
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
 body {
     background: var(--bg-base);
-    font-family: 'Jost', system-ui, sans-serif;
+    font-family: var(--font-body);
     color: var(--fg-default);
-    font-size: 15px; line-height: 1.55;
+    font-size: 15px;
+    line-height: 1.55;
     -webkit-font-smoothing: antialiased;
 }
-img { max-width: 100%; display: block; }
-a { color: inherit; }
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+}
