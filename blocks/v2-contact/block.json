@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/v2-contact",
+	"title": "V2 Contact CTA",
+	"category": "ek_v2",
+	"icon": "email-alt",
+	"description": "Dark closing section with contact details and a form area.",
+	"keywords": [ "contact", "cta", "form", "v2" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

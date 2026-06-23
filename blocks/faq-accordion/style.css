@@ -17,7 +17,7 @@
   justify-content: space-between;
   gap: 24px;
   padding: 26px 0;
-  font-family: "Fraunces", serif;
+  font-family: var(--font-heading);
   font-size: 21px;
   font-weight: 400;
   letter-spacing: -0.005em;

@@ -1,0 +1,127 @@
+{
+    "key": "group_ek_v2_testimonials",
+    "title": "Block: V2 Testimonials & Stats",
+    "fields": [
+        {
+            "key": "field_ek_v2_tst_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_tst_heading",
+            "label": "Heading",
+            "name": "heading",
+            "type": "text",
+            "instructions": "Use <em> for italic accent emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_tst_testimonials",
+            "label": "Testimonials",
+            "name": "testimonials",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "block",
+            "min": 0,
+            "max": 4,
+            "collapsed": "field_ek_v2_tst_author",
+            "button_label": "Add Testimonial",
+            "sub_fields": [
+                {
+                    "key": "field_ek_v2_tst_quote",
+                    "label": "Quote",
+                    "name": "quote",
+                    "type": "textarea",
+                    "required": 0,
+                    "wrapper": { "width": "", "class": "", "id": "" },
+                    "default_value": "",
+                    "rows": 3,
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_ek_v2_tst_author",
+                    "label": "Author",
+                    "name": "author",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "50", "class": "", "id": "" },
+                    "default_value": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_ek_v2_tst_role",
+                    "label": "Role / Location",
+                    "name": "role",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "50", "class": "", "id": "" },
+                    "default_value": "",
+                    "placeholder": ""
+                }
+            ]
+        },
+        {
+            "key": "field_ek_v2_tst_stats",
+            "label": "Stats",
+            "name": "stats",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "table",
+            "min": 0,
+            "max": 4,
+            "collapsed": "",
+            "button_label": "Add Stat",
+            "sub_fields": [
+                {
+                    "key": "field_ek_v2_tst_stat_number",
+                    "label": "Number",
+                    "name": "number",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "40", "class": "", "id": "" },
+                    "default_value": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_ek_v2_tst_stat_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "60", "class": "", "id": "" },
+                    "default_value": "",
+                    "placeholder": ""
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/v2-testimonials"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1750000000
+}

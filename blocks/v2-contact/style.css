@@ -1,0 +1,106 @@
+.v2-contact__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .v2-contact__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+.v2-contact__heading {
+  margin: 0 0 18px;
+  max-width: 16ch;
+}
+.v2-contact__items {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 18px;
+}
+.v2-contact__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border-on-dark);
+}
+.v2-contact__item-label {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+}
+.v2-contact__item-value {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--fg-on-dark);
+  text-decoration: none;
+  transition: color var(--ease);
+}
+.v2-contact__item-value:hover {
+  color: var(--accent-soft);
+}
+.v2-contact__form {
+  padding: 36px;
+  background: rgba(244, 241, 236, 0.04);
+  border: 1px solid var(--border-on-dark);
+  border-radius: 6px;
+}
+.v2-contact input[type=text],
+.v2-contact input[type=email],
+.v2-contact input[type=tel],
+.v2-contact textarea,
+.v2-contact select {
+  width: 100%;
+  padding: 13px 16px;
+  margin-bottom: 14px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border-on-dark);
+  border-radius: 3px;
+  color: var(--fg-on-dark);
+  font-family: var(--font-body);
+  font-size: 15px;
+}
+.v2-contact input[type=text]::placeholder,
+.v2-contact input[type=email]::placeholder,
+.v2-contact input[type=tel]::placeholder,
+.v2-contact textarea::placeholder,
+.v2-contact select::placeholder {
+  color: var(--fg-on-dark-muted);
+}
+.v2-contact input[type=text]:focus,
+.v2-contact input[type=email]:focus,
+.v2-contact input[type=tel]:focus,
+.v2-contact textarea:focus,
+.v2-contact select:focus {
+  outline: none;
+  border-color: var(--accent-soft);
+}
+.v2-contact textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+.v2-contact input[type=submit],
+.v2-contact button[type=submit] {
+  width: 100%;
+  padding: 14px 28px;
+  background: var(--accent-primary);
+  color: #fff;
+  border: 0;
+  border-radius: 3px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  cursor: pointer;
+  transition: background var(--ease);
+}
+.v2-contact input[type=submit]:hover,
+.v2-contact button[type=submit]:hover {
+  background: var(--accent-primary-hv);
+}

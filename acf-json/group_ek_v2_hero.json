@@ -1,0 +1,163 @@
+{
+    "key": "group_ek_v2_hero",
+    "title": "Block: V2 Hero",
+    "fields": [
+        {
+            "key": "field_ek_v2_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_hero_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic accent emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_hero_lead",
+            "label": "Lead",
+            "name": "lead",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_ek_v2_hero_bg_image",
+            "label": "Background Image",
+            "name": "bg_image",
+            "type": "image",
+            "instructions": "Large dusk/exterior photo works best.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array",
+            "library": "all",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_ek_v2_hero_cta1_label",
+            "label": "CTA 1 Label",
+            "name": "cta1_label",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_hero_cta1_url",
+            "label": "CTA 1 URL",
+            "name": "cta1_url",
+            "type": "url",
+            "instructions": "",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_hero_cta2_label",
+            "label": "CTA 2 Label",
+            "name": "cta2_label",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_hero_cta2_url",
+            "label": "CTA 2 URL",
+            "name": "cta2_url",
+            "type": "url",
+            "instructions": "",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_hero_cards",
+            "label": "Overlay Cards",
+            "name": "cards",
+            "type": "repeater",
+            "instructions": "Small info cards shown over the hero image.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "block",
+            "min": 0,
+            "max": 3,
+            "collapsed": "field_ek_v2_hero_card_title",
+            "button_label": "Add Card",
+            "sub_fields": [
+                {
+                    "key": "field_ek_v2_hero_card_title",
+                    "label": "Card Title",
+                    "name": "card_title",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "wrapper": { "width": "", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_ek_v2_hero_card_text",
+                    "label": "Card Text",
+                    "name": "card_text",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "wrapper": { "width": "", "class": "", "id": "" },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 2,
+                    "placeholder": "",
+                    "new_lines": ""
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/v2-hero"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1750000000
+}

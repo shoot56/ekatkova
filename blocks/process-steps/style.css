@@ -17,7 +17,7 @@
 }
 
 .process-step__num {
-  font-family: "Fraunces", serif;
+  font-family: var(--font-heading);
   font-size: 18px;
   font-weight: 400;
   color: var(--accent-primary);
@@ -27,7 +27,7 @@
 }
 
 .process-step__title {
-  font-family: "Fraunces", serif;
+  font-family: var(--font-heading);
   font-size: 22px;
   font-weight: 400;
   line-height: 1.15;

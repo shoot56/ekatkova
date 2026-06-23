@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/v2-quote",
+	"title": "V2 Quote Band",
+	"category": "ek_v2",
+	"icon": "format-quote",
+	"description": "Light band with a large editorial quote and a small supporting note card.",
+	"keywords": [ "quote", "band", "v2" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/v2-featured-property",
+	"title": "V2 Featured Property",
+	"category": "ek_v2",
+	"icon": "admin-home",
+	"description": "Dark split section spotlighting one property with specs, price, and a large photo.",
+	"keywords": [ "featured", "listing", "property", "v2" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

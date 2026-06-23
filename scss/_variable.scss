@@ -1,23 +1,25 @@
 // Design tokens — mirrored in css/style.css :root and theme.json
 :root {
-    // Colors
-    --bg-base: #FAFAF7;
-    --bg-paper: #EDEEF1;
+    // Colors — v2 dark-luxury palette with magenta-plum accent
+    --bg-base: #F4F1EC;
+    --bg-paper: #EAE5DC;
     --bg-card: #FFFFFF;
-    --bg-dark: #0F121A;
-    --bg-dark-deep: #08090F;
-    --fg-default: #0F121A;
-    --fg-mid: #3A3F4A;
-    --fg-muted: #5E6470;
-    --fg-on-dark: #FAFAF7;
-    --accent-primary: #1E3A8A;
-    --accent-primary-hv: #16306F;
-    --accent-secondary: #6B7280;
-    --border-default: #DDDFE4;
-    --border-on-dark: rgba(250, 250, 247, 0.12);
+    --bg-dark: #1A1620;
+    --bg-dark-deep: #110E16;
+    --fg-default: #1A1620;
+    --fg-mid: #423B49;
+    --fg-muted: #6E6675;
+    --fg-on-dark: #F4F1EC;
+    --fg-on-dark-muted: #B5ADB9;
+    --accent-primary: #9E2A6A;
+    --accent-primary-hv: #842258;
+    --accent-secondary: #A98BA0;
+    --accent-soft: #C98BB0;
+    --border-default: #DAD3C8;
+    --border-on-dark: rgba(244, 241, 236, 0.14);
 
     // Typography
-    --font-heading: 'Fraunces', serif;
+    --font-heading: 'Playfair Display', Georgia, serif;
     --font-body: 'Jost', system-ui, sans-serif;
     --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
 

@@ -8,20 +8,20 @@
     },
     "color": {
       "palette": [
-        { "slug": "base", "color": "#FAFAF7", "name": "Base" },
-        { "slug": "paper", "color": "#EDEEF1", "name": "Paper" },
-        { "slug": "dark", "color": "#0F121A", "name": "Dark" },
-        { "slug": "cobalt", "color": "#1E3A8A", "name": "Cobalt" },
-        { "slug": "slate", "color": "#6B7280", "name": "Slate" },
-        { "slug": "ink", "color": "#0F121A", "name": "Ink" }
+        { "slug": "base", "color": "#F4F1EC", "name": "Base" },
+        { "slug": "paper", "color": "#EAE5DC", "name": "Paper" },
+        { "slug": "dark", "color": "#1A1620", "name": "Dark" },
+        { "slug": "magenta", "color": "#9E2A6A", "name": "Magenta" },
+        { "slug": "mauve", "color": "#C98BB0", "name": "Mauve" },
+        { "slug": "ink", "color": "#1A1620", "name": "Ink" }
       ]
     },
     "typography": {
       "fontFamilies": [
         {
-          "fontFamily": "'Fraunces', serif",
-          "slug": "fraunces",
-          "name": "Fraunces"
+          "fontFamily": "'Playfair Display', Georgia, serif",
+          "slug": "playfair",
+          "name": "Playfair Display"
         },
         {
           "fontFamily": "'Jost', sans-serif",

@@ -1,0 +1,113 @@
+// V2 Contact CTA — dark closing block with details and a form.
+.v2-contact {
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 56px;
+        align-items: start;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+    }
+
+    &__heading {
+        margin: 0 0 18px;
+        max-width: 16ch;
+    }
+
+    &__items {
+        list-style: none;
+        margin: 36px 0 0;
+        padding: 0;
+        display: grid;
+        gap: 18px;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border-on-dark);
+    }
+
+    &__item-label {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--accent-soft);
+    }
+
+    &__item-value {
+        font-family: var(--font-heading);
+        font-size: 1.25rem;
+        color: var(--fg-on-dark);
+        text-decoration: none;
+        transition: color var(--ease);
+
+        &:hover {
+            color: var(--accent-soft);
+        }
+    }
+
+    // Form area — works with Contact Form 7 markup or plain inputs.
+    &__form {
+        padding: 36px;
+        background: rgba(244, 241, 236, 0.04);
+        border: 1px solid var(--border-on-dark);
+        border-radius: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea,
+    select {
+        width: 100%;
+        padding: 13px 16px;
+        margin-bottom: 14px;
+        background: var(--bg-dark);
+        border: 1px solid var(--border-on-dark);
+        border-radius: 3px;
+        color: var(--fg-on-dark);
+        font-family: var(--font-body);
+        font-size: 15px;
+
+        &::placeholder {
+            color: var(--fg-on-dark-muted);
+        }
+
+        &:focus {
+            outline: none;
+            border-color: var(--accent-soft);
+        }
+    }
+
+    textarea {
+        min-height: 120px;
+        resize: vertical;
+    }
+
+    input[type="submit"],
+    button[type="submit"] {
+        width: 100%;
+        padding: 14px 28px;
+        background: var(--accent-primary);
+        color: #fff;
+        border: 0;
+        border-radius: 3px;
+        font-family: var(--font-body);
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        text-transform: none;
+        cursor: pointer;
+        transition: background var(--ease);
+
+        &:hover {
+            background: var(--accent-primary-hv);
+        }
+    }
+}

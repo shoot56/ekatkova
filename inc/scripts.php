@@ -15,7 +15,7 @@ function ekatkova_register_base_styles() {
 	if ( ! wp_style_is( 'ekatkova-fonts', 'registered' ) ) {
 		wp_register_style(
 			'ekatkova-fonts',
-			'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap',
+			'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap',
 			array(),
 			null
 		);

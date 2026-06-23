@@ -28,7 +28,7 @@
 }
 
 .creds__v {
-  font-family: "Fraunces", serif;
+  font-family: var(--font-heading);
   font-size: 18px;
   font-weight: 400;
   color: var(--fg-default);

@@ -1,0 +1,128 @@
+{
+    "key": "group_ek_v2_featured_property",
+    "title": "Block: V2 Featured Property",
+    "fields": [
+        {
+            "key": "field_ek_v2_feat_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Use <em> for italic accent emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_location",
+            "label": "Location",
+            "name": "location",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_beds",
+            "label": "Beds",
+            "name": "beds",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "33", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_baths",
+            "label": "Baths",
+            "name": "baths",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "33", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_area",
+            "label": "Area (sq ft)",
+            "name": "area",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "34", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_price",
+            "label": "Price",
+            "name": "price",
+            "type": "text",
+            "instructions": "e.g. $11,777,000",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_cta_label",
+            "label": "CTA Label",
+            "name": "cta_label",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_cta_url",
+            "label": "CTA URL",
+            "name": "cta_url",
+            "type": "url",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_feat_image",
+            "label": "Image",
+            "name": "image",
+            "type": "image",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array",
+            "library": "all",
+            "preview_size": "medium"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/v2-featured-property"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1750000000
+}

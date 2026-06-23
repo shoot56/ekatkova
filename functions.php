@@ -56,7 +56,7 @@ add_action( 'after_setup_theme', 'ekatkova_setup' );
 function ekatkova_editor_styles() {
 	add_editor_style(
 		array(
-			'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap',
+			'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap',
 			'css/style.css',
 			'css/editor-canvas.css',
 		)

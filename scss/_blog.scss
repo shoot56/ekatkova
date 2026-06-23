@@ -96,7 +96,7 @@
         margin: 0;
 
         em {
-            font-style: italic;
+            font-style: normal;
             color: var(--accent-primary);
         }
     }
@@ -142,7 +142,7 @@
         margin: 14px 0 0;
 
         em {
-            font-style: italic;
+            font-style: normal;
             color: var(--accent-primary);
         }
     }
@@ -226,7 +226,7 @@
         color: var(--fg-default);
 
         em {
-            font-style: italic;
+            font-style: normal;
             color: var(--accent-primary);
         }
     }
@@ -336,7 +336,7 @@
             padding: 8px 0 8px 32px;
             border-left: 2px solid var(--accent-primary);
             font-family: var(--font-heading);
-            font-style: italic;
+            font-style: normal;
             font-size: 24px;
             line-height: 1.4;
             color: var(--fg-default);

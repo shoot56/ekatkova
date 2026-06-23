@@ -15,6 +15,10 @@ function ekatkova_block_categories( $categories ) {
 	return array_merge(
 		array(
 			array(
+				'slug'  => 'ek_v2',
+				'title' => __( 'Ekatkova v2', 'ekatkova' ),
+			),
+			array(
 				'slug'  => 'ek_blocks',
 				'title' => __( 'Ekatkova Blocks', 'ekatkova' ),
 			),

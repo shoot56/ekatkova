@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/v2-insights",
+	"title": "V2 Insights Grid",
+	"category": "ek_v2",
+	"icon": "welcome-write-blog",
+	"description": "Light section pulling the latest journal posts into a card grid.",
+	"keywords": [ "blog", "journal", "insights", "v2" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

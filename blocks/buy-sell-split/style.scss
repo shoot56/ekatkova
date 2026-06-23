@@ -24,14 +24,14 @@
 }
 
 .split__num {
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-heading);
 	font-size: 14px;
 	color: var(--accent-secondary);
 	letter-spacing: 0.08em;
 }
 
 .split__title {
-	font-family: 'Fraunces', serif;
+	font-family: var(--font-heading);
 	font-size: clamp(34px, 4vw, 48px);
 	line-height: 1.05;
 	font-weight: 400;
@@ -40,7 +40,7 @@
 }
 
 .split__title em {
-	font-style: italic;
+	font-style: normal;
 	color: var(--accent-primary);
 }
 

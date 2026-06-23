@@ -1,0 +1,79 @@
+{
+    "key": "group_ek_v2_insights",
+    "title": "Block: V2 Insights Grid",
+    "fields": [
+        {
+            "key": "field_ek_v2_ins_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_ins_heading",
+            "label": "Heading",
+            "name": "heading",
+            "type": "text",
+            "instructions": "Use <em> for italic accent emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_ins_link_label",
+            "label": "Link Label",
+            "name": "link_label",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_ins_link_url",
+            "label": "Link URL",
+            "name": "link_url",
+            "type": "url",
+            "required": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_ins_count",
+            "label": "Number of Posts",
+            "name": "count",
+            "type": "number",
+            "instructions": "Defaults to 4.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 4,
+            "min": 1,
+            "max": 8,
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/v2-insights"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1750000000
+}

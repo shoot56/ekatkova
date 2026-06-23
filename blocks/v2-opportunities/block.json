@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ek/v2-opportunities",
+	"title": "V2 Opportunities Grid",
+	"category": "ek_v2",
+	"icon": "grid-view",
+	"description": "Light section with a heading and a row of property/area tiles.",
+	"keywords": [ "grid", "tiles", "v2", "areas" ],
+	"acf": {
+		"mode": "preview",
+		"blockVersion": 3,
+		"renderTemplate": "block-render.php"
+	},
+	"supports": {
+		"anchor": true,
+		"align": false
+	},
+	"style": [ "file:./style.css" ]
+}

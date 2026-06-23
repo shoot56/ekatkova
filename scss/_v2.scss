@@ -1,0 +1,177 @@
+// ─────────────────────────────────────────────────────────────
+// V2 design system — shared atoms for the dark-luxury homepage.
+// Block-specific layout lives in each blocks/v2-*/style.scss.
+// ─────────────────────────────────────────────────────────────
+
+// Section rhythm
+.v2-section {
+    position: relative;
+    padding: 96px 0;
+
+    @media (max-width: 900px) {
+        padding: 64px 0;
+    }
+}
+
+.v2-section--dark {
+    background: var(--bg-dark);
+    color: var(--fg-on-dark);
+}
+
+.v2-section--deep {
+    background: var(--bg-dark-deep);
+    color: var(--fg-on-dark);
+}
+
+.v2-section--light {
+    background: var(--bg-base);
+    color: var(--fg-default);
+}
+
+// Eyebrow label
+.v2-eyebrow {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+    margin: 0 0 18px;
+}
+
+.v2-eyebrow--light {
+    color: var(--accent-soft);
+}
+
+// Section headings
+.v2-heading {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    line-height: 1.06;
+    letter-spacing: -0.01em;
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    margin: 0;
+
+    em {
+        font-style: normal;
+        color: var(--accent-primary);
+    }
+}
+
+.v2-section--dark .v2-heading em,
+.v2-section--deep .v2-heading em {
+    color: var(--accent-soft);
+}
+
+.v2-lead {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: var(--fg-muted);
+    max-width: 54ch;
+}
+
+.v2-section--dark .v2-lead,
+.v2-section--deep .v2-lead {
+    color: var(--fg-on-dark-muted);
+}
+
+// Buttons
+.v2-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 28px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    border-radius: 2px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+
+    &:hover {
+        transform: translateY(-2px);
+    }
+}
+
+.v2-btn--primary {
+    background: var(--accent-primary);
+    color: #fff;
+    border-color: var(--accent-primary);
+
+    &:hover {
+        background: var(--accent-primary-hv);
+        border-color: var(--accent-primary-hv);
+    }
+}
+
+.v2-btn--ghost {
+    background: transparent;
+    color: var(--fg-on-dark);
+    border-color: var(--border-on-dark);
+
+    &:hover {
+        background: rgba(244, 241, 236, 0.08);
+        border-color: var(--fg-on-dark);
+    }
+}
+
+.v2-btn--dark {
+    background: var(--bg-dark);
+    color: var(--fg-on-dark);
+    border-color: var(--bg-dark);
+
+    &:hover {
+        background: var(--accent-primary);
+        border-color: var(--accent-primary);
+    }
+}
+
+// Text link with arrow
+.v2-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--accent-primary);
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+    transition: gap var(--ease), color var(--ease);
+
+    &:hover {
+        gap: 12px;
+    }
+}
+
+.v2-section--dark .v2-text-link,
+.v2-section--deep .v2-text-link {
+    color: var(--accent-soft);
+}
+
+// Shared section header (eyebrow + heading + optional link)
+.v2-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+    margin-bottom: 48px;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 32px;
+    }
+}
+
+.v2-section-head__text {
+    max-width: 40ch;
+}

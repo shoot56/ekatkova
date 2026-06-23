@@ -1,0 +1,114 @@
+{
+    "key": "group_ek_v2_contact",
+    "title": "Block: V2 Contact CTA",
+    "fields": [
+        {
+            "key": "field_ek_v2_con_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_con_heading",
+            "label": "Heading",
+            "name": "heading",
+            "type": "text",
+            "instructions": "Use <em> for italic accent emphasis.",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_ek_v2_con_body",
+            "label": "Body",
+            "name": "body",
+            "type": "textarea",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "rows": 3,
+            "new_lines": ""
+        },
+        {
+            "key": "field_ek_v2_con_items",
+            "label": "Contact Items",
+            "name": "contact_items",
+            "type": "repeater",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "layout": "table",
+            "min": 0,
+            "max": 5,
+            "collapsed": "field_ek_v2_con_item_value",
+            "button_label": "Add Item",
+            "sub_fields": [
+                {
+                    "key": "field_ek_v2_con_item_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "30", "class": "", "id": "" },
+                    "default_value": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_ek_v2_con_item_value",
+                    "label": "Value",
+                    "name": "value",
+                    "type": "text",
+                    "required": 0,
+                    "wrapper": { "width": "40", "class": "", "id": "" },
+                    "default_value": "",
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_ek_v2_con_item_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "text",
+                    "instructions": "Optional. e.g. mailto: or tel:",
+                    "required": 0,
+                    "wrapper": { "width": "30", "class": "", "id": "" },
+                    "default_value": "",
+                    "placeholder": ""
+                }
+            ]
+        },
+        {
+            "key": "field_ek_v2_con_form_shortcode",
+            "label": "Form Shortcode",
+            "name": "form_shortcode",
+            "type": "text",
+            "instructions": "Paste a Contact Form 7 shortcode, e.g. [contact-form-7 id=\"123\"].",
+            "required": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "ek/v2-contact"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1750000000
+}
